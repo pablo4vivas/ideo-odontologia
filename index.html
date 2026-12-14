@@ -657,28 +657,26 @@
 .page-view button:hover,.page-view a[role="button"]:hover,.page-view .btn-slide:hover,.page-view .btn-slide-violeta:hover,.page-view button:focus-visible,.page-view a[role="button"]:focus-visible{background:linear-gradient(145deg,#f3e8ff 0%,#ddd6fe 100%)!important;background-image:none!important;color:#1e1b4b!important;border-color:#a78bfa!important;box-shadow:0 6px 14px rgba(109,40,217,.16)!important;transform:translateY(-2px)!important;}
 .page-view button:hover *,.page-view a[role="button"]:hover *,.page-view .btn-slide:hover *,.page-view .btn-slide-violeta:hover *{color:#1e1b4b!important;}
 
-    /* IDEO_PANEL_TITLES_COLOR_V2: unifica color legible solo en titulos y etiquetas de paneles */
-    main :is(h1, h2, h3, h4),
-    section :is(h1, h2, h3, h4),
-    [class*="panel"] :is(h1, h2, h3, h4),
-    [class*="card"] :is(h1, h2, h3, h4),
-    .accent-word,
-    .cuadro-degradado-principal .accent-word,
-    .cuadro-degradado-marfil .accent-word,
-    .cuadro-degradado-azul .accent-word {
-      color: #4A1D7A !important;
-    }
-    .cuadro-degradado-azul :is(h1, h2, h3, h4),
+.cuadro-degradado-azul :is(h1, h2, h3, h4),
     .cuadro-degradado-azul .accent-word {
       color: #E5D4FF !important;
     }
 
-    /* IDEO_TOP_CARDS_TITLES_V4: solo titulos de los dos paneles grandes superiores */
-    .page-view.active .grid.lg\:grid-cols-12 > div :is(h1, h2) {
-      color: #1E1035 !important;
+
+    /* IDEO_ALL_TITLES_UNIFIED_V5: unifica color de todos los titulos frente a textos descriptivos */
+    .page-view :is(h1, h2, h3),
+    .card-iluminable :is(h1, h2, h3),
+    .cuadro-degradado-principal :is(h1, h2, h3),
+    .cuadro-degradado-marfil :is(h1, h2, h3),
+    .cuadro-degradado-azul :is(h1, h2, h3) {
+      color: #4C1D95 !important;
     }
-    .page-view.active .grid.lg\:grid-cols-12 > div :is(h1, h2) .accent-word {
-      color: #6B21A8 !important;
+    .page-view :is(h1, h2, h3) .accent-word,
+    .card-iluminable :is(h1, h2, h3) .accent-word,
+    .cuadro-degradado-principal :is(h1, h2, h3) .accent-word,
+    .cuadro-degradado-marfil :is(h1, h2, h3) .accent-word,
+    .cuadro-degradado-azul :is(h1, h2, h3) .accent-word {
+      color: #7E22CE !important;
     }
 </style>
 </head>
