@@ -1,0 +1,5 @@
+snapshots/
+*.bak*
+*.antes_de_restaurar
+*.py
+.DS_Store
