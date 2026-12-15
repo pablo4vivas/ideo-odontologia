@@ -760,7 +760,7 @@
 
       <div class="flex items-center gap-3 shrink-0">
         <button onclick="openVirtualReception('general')" class="px-4 sm:px-5 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-ideo-violeta text-ideo-marfil hover:bg-ideo-azul transition-colors flex items-center gap-2 whitespace-nowrap">
-          <span>Recepción Virtual</span>
+          <span>Admisiones IDEO</span>
           <span>→</span>
         </button>
         <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Abrir menú" class="lg:hidden p-2.5 rounded-lg border border-ideo-linea text-ideo-azul hover:border-ideo-violeta">
@@ -995,7 +995,7 @@
               <span class="btn-arrow">→</span>
             </button>
             <button onclick="event.stopPropagation(); openVirtualReception('programa')" class="btn-slide btn-slide-azul px-5 py-3 rounded-lg text-sm flex items-center gap-2">
-              <span>Consultar con Recepción Virtual</span>
+              <span>Consultar con Admisiones IDEO</span>
               <span class="btn-arrow">→</span>
             </button>
           </div>
@@ -1144,7 +1144,7 @@
                 <span class="btn-arrow">→</span>
               </button>
               <button onclick="event.stopPropagation(); openVirtualReception('general')" class="btn-slide btn-slide-azul px-5 py-3 rounded-lg text-sm flex items-center gap-2">
-                <span>Consultar en Recepción Virtual</span>
+                <span>Consultar en Admisiones IDEO</span>
                 <span class="btn-arrow">→</span>
               </button>
             </div>
@@ -1169,7 +1169,7 @@
               Conoce cómo se estructura la formación de 180 horas y cómo acceder a la preventa hasta el 21 de diciembre o postular a beca.
             </p>
             <button onclick="event.stopPropagation(); openVirtualReception('masterclass')" class="btn-slide btn-slide-violeta px-6 py-3.5 rounded-lg text-sm flex items-center gap-2">
-              <span>Solicitar acceso en Recepción Virtual</span>
+              <span>Solicitar acceso en Admisiones IDEO</span>
               <span class="btn-arrow">→</span>
             </button>
           </div>
@@ -1249,19 +1249,15 @@
       <div class="px-5 py-4 flex items-center justify-between border-b border-ideo-marfil/20">
         <div>
           <span class="text-[10px] font-semibold uppercase tracking-[0.2em] accent-word">IDEO Odontología</span>
-          <h3 class="font-serif text-xl font-semibold">Recepción Virtual con IA</h3>
+          <h3 class="font-serif text-xl font-semibold">Admisiones IDEO</h3>
         </div>
-        <button onclick="closeVirtualReception()" aria-label="Cerrar recepción virtual" class="btn-slide btn-slide-azul px-3 py-1.5 rounded-lg text-xs">
+        <button onclick="closeVirtualReception()" aria-label="Cerrar Admisiones IDEO" class="btn-slide btn-slide-azul px-3 py-1.5 rounded-lg text-xs">
           Cerrar ✕
         </button>
       </div>
-      <div id="chat-messages" class="chat-scroll flex-1 overflow-y-auto p-5 space-y-3.5 text-sm"></div>
-      <form id="chat-form" onsubmit="handleChatSubmit(event)" class="p-4 border-t border-ideo-marfil/20 bg-ideo-marfil flex gap-2.5">
-        <input id="chat-input" type="text" required placeholder="Escribe tu consulta..." class="flex-1 px-4 py-2.5 rounded-lg bg-ideo-superficie border border-ideo-linea text-sm text-ideo-azul focus:outline-none" />
-        <button type="submit" class="px-5 py-2.5 rounded-lg text-xs font-semibold bg-ideo-violeta text-ideo-marfil hover:bg-ideo-azul shrink-0">
-          Enviar →
-        </button>
-      </form>
+      <div class="p-3 sm:p-4">
+        <iframe src="https://recepcionista-virtual.onrender.com/w/dento-decodificacion?wa=5493517713663" title="Admisiones IDEO" style="width:100%;height:560px;max-height:80vh;border:0;border-radius:20px" loading="lazy"></iframe>
+      </div>
     </div>
   </div>
 
@@ -1399,51 +1395,12 @@
 
     function openVirtualReception(contextKey) {
       const modal = document.getElementById('virtual-reception-modal');
-      const box = document.getElementById('chat-messages');
-      if (!modal || !box) return;
-      const greetings = {
-        beca: 'Hola, bienvenido a la Recepción Virtual de IDEO Odontología. Puedo orientarte sobre cómo postular o consultar disponibilidad de beca para la Formación en Ozonoterapia Odontológica (180 horas) dirigida por la Dra. Elvira Rosas Alvarado.',
-        cuotas: 'En la Recepción Virtual de IDEO podemos explicarte cómo funciona el plan en cuotas, la preventa vigente hasta el 21 de diciembre y las opciones de contado o grupos.',
-        contado: 'La etapa de preventa está vigente hasta el 21 de diciembre con condiciones preferenciales para pago de contado en la formación de 180 horas.',
-        grupos: 'Contamos con opciones pensadas para grupos o equipos clínicos que ingresan a la cohorte 2027.',
-        masterclass: 'La Masterclass introduce los ejes centrales de la ozonoterapia odontológica y el enfoque de IDEO.',
-        programa: 'La Formación en Ozonoterapia Odontológica cuenta con 180 horas académicas, modalidad 100% online con práctica y respaldo de la UCV, Educación Continua UCV y AMAO.',
-        general: 'Hola, soy la Recepción Virtual de IDEO Odontología. Puedes consultarme sobre el programa de 180 horas, avales (UCV y AMAO), Método Dento Decodificación, preventa hasta el 21 de diciembre, cuotas o becas.'
-      };
-      box.innerHTML = `<div class="p-3.5 rounded-xl bg-ideo-marfil text-ideo-azul leading-relaxed">${greetings[contextKey] || greetings.general}</div>`;
+      if (!modal) return;
       modal.classList.remove('hidden');
-      document.getElementById('chat-input')?.focus();
     }
 
     function closeVirtualReception() {
       document.getElementById('virtual-reception-modal')?.classList.add('hidden');
-    }
-
-    function buildAssistantReply(rawText) {
-      const q = rawText.toLowerCase();
-      if (q.includes('beca')) return 'Las becas están sujetas a evaluación y cupos de la cohorte 2027 para la Formación en Ozonoterapia Odontológica (180 horas).';
-      if (q.includes('cuota') || q.includes('pago') || q.includes('precio') || q.includes('preventa') || q.includes('21')) return 'La preventa se mantiene vigente hasta el 21 de diciembre y existen alternativas en cuotas, contado, grupos y evaluación de becas para el programa de 180 horas.';
-      if (q.includes('aval') || q.includes('ucv') || q.includes('amao')) return 'La formación cuenta con el respaldo académico de la Universidad Central de Venezuela (UCV), Educación Continua UCV y AMAO.';
-      return 'La Formación en Ozonoterapia Odontológica abarca 180 horas académicas, modalidad 100% online con práctica y docentes internacionales.';
-    }
-
-    function handleChatSubmit(event) {
-      event.preventDefault();
-      const input = document.getElementById('chat-input');
-      const box = document.getElementById('chat-messages');
-      if (!input || !box) return;
-      const text = input.value.trim();
-      if (!text) return;
-      const u = document.createElement('div');
-      u.className = 'p-3.5 rounded-xl bg-ideo-marfil/15 text-ideo-marfil border border-ideo-marfil/25 ml-8 leading-relaxed';
-      u.textContent = text;
-      const b = document.createElement('div');
-      b.className = 'p-3.5 rounded-xl bg-ideo-marfil text-ideo-azul mr-6 leading-relaxed';
-      b.textContent = buildAssistantReply(text);
-      box.appendChild(u);
-      box.appendChild(b);
-      input.value = '';
-      box.scrollTop = box.scrollHeight;
     }
 
     function handleGuiaSubmit(event) {
