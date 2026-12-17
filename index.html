@@ -788,6 +788,51 @@
 
     <!-- VISTA 1: INICIO (PORTADA ENFOCADA + ACCESO A CADA SECCIÓN) -->
     <section id="page-inicio" class="page-view active">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-8 pb-2">
+        <div class="relative group">
+          <!-- Brillo fluor trasero con colores de marca -->
+          <div class="pointer-events-none absolute -inset-2 sm:-inset-3 rounded-3xl opacity-80 blur-2xl" style="background: linear-gradient(120deg, rgba(168, 85, 247, 0.72), rgba(217, 70, 239, 0.65), rgba(124, 58, 237, 0.75), rgba(192, 132, 252, 0.65));"></div>
+          <div class="pointer-events-none absolute -inset-0.5 rounded-2xl opacity-90 blur-sm" style="background: linear-gradient(135deg, rgba(232, 121, 249, 0.85), rgba(139, 92, 246, 0.85), rgba(192, 132, 252, 0.85));"></div>
+
+          <div onclick="iluminarCuadro(this)" class="relative card-iluminable cuadro-degradado-principal grid grid-cols-1 lg:grid-cols-12 gap-8 items-center rounded-2xl p-6 sm:p-9 cursor-pointer border border-fuchsia-300/80" style="box-shadow: 0 0 36px rgba(217, 70, 239, 0.50), 0 0 78px rgba(139, 92, 246, 0.36);">
+            <div class="lg:col-span-7 space-y-5">
+              <div class="flex flex-wrap items-center gap-2.5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.2em] accent-word">Producto Estrella · Acceso Prioritario</span>
+                <span class="text-[11px] font-semibold uppercase tracking-[0.14em] px-3 py-1 rounded-full bg-fuchsia-400/25 text-fuchsia-100 border border-fuchsia-300/70" style="box-shadow: 0 0 18px rgba(232, 121, 249, 0.60);">Preventa hasta el 21 de diciembre</span>
+              </div>
+
+              <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold leading-[1.1]">
+                Masterclass de <span class="accent-word italic font-normal">Ozonoterapia</span> Odontológica
+              </h2>
+
+              <p class="text-sm sm:text-base leading-relaxed">
+                El encuentro introductorio ideal para conocer por dentro nuestra formación de <strong>180 horas académicas</strong>: cómo se articulan los protocolos clínicos de ozonoterapia con la evidencia científica y el enfoque integrativo de <strong>Dento Decodificación</strong>, dirigida por la Dra. Elvira Rosas Alvarado.
+              </p>
+
+              <p class="text-xs sm:text-sm leading-relaxed text-ideo-marfil/90">
+                Durante la sesión vas a ver la hoja de ruta completa de módulos, las aplicaciones prácticas en consulta, las condiciones de preventa y el proceso para <strong>postular a una beca</strong> según disponibilidad de la cohorte, con acompañamiento directo desde Admisiones IDEO.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-3.5 pt-1">
+                <button onclick="event.stopPropagation(); openVirtualReception('masterclass')" class="btn-slide btn-slide-violeta px-6 py-3.5 rounded-lg text-sm flex items-center gap-2.5" style="box-shadow: 0 0 26px rgba(217, 70, 239, 0.65);">
+                  <span>Solicitar acceso en Admisiones IDEO</span>
+                  <span class="btn-arrow">→</span>
+                </button>
+                <button onclick="event.stopPropagation(); navigateToSection('ozonoterapia', 'seccion-inversion-ozono')" class="btn-slide btn-slide-azul px-5 py-3.5 rounded-lg text-sm flex items-center gap-2">
+                  <span>Ver cuotas y becas</span>
+                  <span class="btn-arrow">→</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5">
+              <div class="aspect-[16/11] rounded-xl overflow-hidden border border-fuchsia-300/70 bg-ideo-superficie" style="box-shadow: 0 0 32px rgba(192, 132, 252, 0.60);">
+                <img src="/assets/media/cronopios/2.jpg" alt="Masterclass de Ozonoterapia Odontológica" class="w-full h-full object-cover" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
       <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-10 pb-16 space-y-10">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           <div onclick="iluminarCuadro(this)" class="card-iluminable cuadro-degradado-principal lg:col-span-8 space-y-6 p-6 sm:p-8 rounded-2xl cursor-pointer flex flex-col justify-between">
@@ -1003,34 +1048,6 @@
           }
         }
       </script>
-
-      <section id="inicio-masterclass" class="page-view active">
-        <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-10 pb-4">
-          <div onclick="iluminarCuadro(this)" class="card-iluminable cuadro-degradado-principal grid grid-cols-1 lg:grid-cols-12 gap-8 items-center rounded-2xl p-6 sm:p-8 cursor-pointer border border-fuchsia-300/70" style="box-shadow: 0 0 28px rgba(217, 70, 239, 0.42), 0 0 64px rgba(168, 85, 247, 0.22);">
-            <div class="lg:col-span-7 space-y-4">
-              <div class="flex flex-wrap items-center gap-2.5">
-                <span class="text-[11px] font-semibold uppercase tracking-[0.2em] accent-word">Producto Estrella · Encuentro Introductorio</span>
-                <span class="text-[11px] font-semibold uppercase tracking-[0.14em] px-2.5 py-0.5 rounded-full bg-fuchsia-400/20 text-fuchsia-200 border border-fuchsia-300/50" style="box-shadow: 0 0 14px rgba(232, 121, 249, 0.45);">Cupos y Preventa Activos</span>
-              </div>
-              <h2 class="font-serif text-3xl sm:text-4xl font-semibold leading-tight">
-                Masterclass de <span class="accent-word italic font-normal">Ozonoterapia</span> Odontológica
-              </h2>
-              <p class="text-sm sm:text-base leading-relaxed">
-                Descubrí cómo se estructura la formación de 180 horas y cómo acceder a la preventa hasta el 21 de diciembre o postular a beca, con acompañamiento directo desde Admisiones IDEO.
-              </p>
-              <button onclick="event.stopPropagation(); openVirtualReception('masterclass')" class="btn-slide btn-slide-violeta px-6 py-3.5 rounded-lg text-sm flex items-center gap-2" style="box-shadow: 0 0 20px rgba(217, 70, 239, 0.45);">
-                <span>Solicitar acceso en Admisiones IDEO</span>
-                <span class="btn-arrow">→</span>
-              </button>
-            </div>
-            <div class="lg:col-span-5">
-              <div class="aspect-[16/11] rounded-xl overflow-hidden border border-fuchsia-300/50 bg-ideo-superficie" style="box-shadow: 0 0 24px rgba(192, 132, 252, 0.45);">
-                <img src="/assets/media/cronopios/2.jpg" alt="Masterclass de Ozonoterapia Odontológica" class="w-full h-full object-cover" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
     </section>
 
