@@ -1629,21 +1629,6 @@
     function showReceptionFallback(msg) {
       const statusText = document.getElementById('virtual-reception-status-text');
       const fallback = document.getElementById('virtual-reception-fallback');
-      if (statusText) statusText.textContent = msg || 'Conexión no disponible en el recuadro.';
-      if (fallback) fallback.classList.remove('hidden');
-    }
-
-    let receptionWatchdogTimer = null;
-    let lastReceptionContext = 'general';
-
-    function buildReceptionUrl(contextKey) {
-      const baseUrl = 'https://recepcionista-virtual.onrender.com/w/dento-decodificacion?wa=5493517713663';
-      return contextKey ? `${baseUrl}&ctx=${encodeURIComponent(contextKey)}` : baseUrl;
-    }
-
-    function showReceptionFallback(msg) {
-      const statusText = document.getElementById('virtual-reception-status-text');
-      const fallback = document.getElementById('virtual-reception-fallback');
       const frame = document.getElementById('virtual-reception-frame');
       if (statusText) statusText.textContent = msg || 'Acceso directo listo.';
       if (fallback) fallback.classList.remove('hidden');
