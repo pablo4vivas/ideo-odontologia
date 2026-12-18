@@ -1451,7 +1451,7 @@
         </div>
         <div class="flex items-center gap-2 shrink-0">
           <button type="button" onclick="retryVirtualReception()" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-ideo-marfil/15 text-ideo-marfil border border-ideo-marfil/40 hover:bg-ideo-marfil/25 transition-colors cursor-pointer">
-            Reintentar
+            Probar embebido
           </button>
           <button type="button" onclick="closeVirtualReception()" aria-label="Cerrar Admisiones IDEO" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#F5F3EE] text-[#142B4D] border border-[#F5F3EE] hover:bg-[#D8C5F5] transition-colors cursor-pointer">
             Cerrar ×
@@ -1459,34 +1459,33 @@
         </div>
       </div>
 
-      <div class="relative p-3 sm:p-4 flex-1 flex flex-col gap-3 overflow-y-auto">
-        <div id="virtual-reception-status" class="rounded-xl border border-ideo-marfil/25 bg-ideo-azul/60 px-4 py-3 text-xs text-ideo-marfil/90 flex items-center justify-between gap-3">
-          <span id="virtual-reception-status-text">Conectando con Admisiones IDEO...</span>
+      <div class="relative p-4 flex-1 flex flex-col gap-3.5 overflow-y-auto">
+        <div id="virtual-reception-status" class="rounded-xl border border-ideo-marfil/25 bg-ideo-azul/60 px-4 py-2.5 text-xs text-ideo-marfil/90 flex items-center justify-between gap-3">
+          <span id="virtual-reception-status-text">Acceso directo listo (evita caídas del visor).</span>
           <a id="virtual-reception-direct-link" href="https://recepcionista-virtual.onrender.com/w/dento-decodificacion?wa=5493517713663" target="_blank" rel="noopener noreferrer" class="underline font-semibold whitespace-nowrap text-ideo-lila hover:text-ideo-marfil">
             Abrir en pestaña nueva ↗
           </a>
         </div>
 
-        <iframe id="virtual-reception-frame" src="https://recepcionista-virtual.onrender.com/w/dento-decodificacion?wa=5493517713663" title="Admisiones IDEO" allow="microphone; autoplay; clipboard-write" style="width:100%;height:420px;max-height:58vh;border:0;border-radius:16px;background:#0f1d33"></iframe>
-
-        <div id="virtual-reception-fallback" class="hidden rounded-xl border border-fuchsia-300/40 bg-ideo-azul/85 p-4 text-center space-y-3">
-          <p class="text-sm font-semibold text-ideo-marfil">El asistente no pudo mostrarse dentro del recuadro.</p>
-          <p class="text-xs text-ideo-marfil/80 leading-relaxed">
-            Puede deberse a un reinicio temporal del servidor o al bloqueo de inserción del navegador. Podés reintentar la conexión o abrir Admisiones IDEO en una pestaña aparte.
+        <div id="virtual-reception-fallback" class="rounded-xl border border-fuchsia-300/40 bg-ideo-azul/85 p-5 text-center space-y-3">
+          <p class="text-sm font-semibold text-ideo-marfil">Asistente de Admisiones IDEO</p>
+          <p class="text-xs text-ideo-marfil/85 leading-relaxed">
+            Para evitar la pantalla de error del navegador dentro del recuadro, te recomendamos abrir el asistente en una pestaña nueva. Si querés, también podés intentar cargarlo embebido.
           </p>
-          <div class="flex flex-wrap items-center justify-center gap-2.5">
-            <button type="button" onclick="retryVirtualReception()" class="px-4 py-2 rounded-lg text-xs font-semibold bg-[#F5F3EE] text-[#142B4D] hover:bg-[#D8C5F5] transition-colors cursor-pointer">
-              Reintentar conexión
-            </button>
-            <a id="virtual-reception-fallback-link" href="https://recepcionista-virtual.onrender.com/w/dento-decodificacion?wa=5493517713663" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg text-xs font-semibold bg-ideo-violeta text-ideo-marfil border border-ideo-marfil/40 hover:bg-ideo-azul transition-colors">
+          <div class="flex flex-wrap items-center justify-center gap-2.5 pt-1">
+            <a id="virtual-reception-fallback-link" href="https://recepcionista-virtual.onrender.com/w/dento-decodificacion?wa=5493517713663" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-lg text-xs font-semibold bg-[#F5F3EE] text-[#142B4D] hover:bg-[#D8C5F5] transition-colors">
               Abrir Admisiones IDEO ↗
             </a>
+            <button type="button" onclick="retryVirtualReception()" class="px-4 py-2.5 rounded-lg text-xs font-semibold bg-ideo-violeta text-ideo-marfil border border-ideo-marfil/40 hover:bg-ideo-azul transition-colors cursor-pointer">
+              Cargar aquí dentro
+            </button>
           </div>
         </div>
+
+        <iframe id="virtual-reception-frame" src="about:blank" title="Admisiones IDEO" allow="microphone; autoplay; clipboard-write" class="hidden" style="width:100%;height:420px;max-height:56vh;border:0;border-radius:16px;background:#0f1d33"></iframe>
       </div>
     </div>
   </div>
-
   <script>
     const SYLLABUS_ITEMS = [
       { category: 'fundamentos', code: 'EJE 01', title: 'Bioquímica del Ozono y Estrés Oxidativo', summary: 'Mecanismos de acción, especies reactivas controladas, modulación redox y bases fisiológicas en tejidos orales.' },
@@ -1634,6 +1633,23 @@
       if (fallback) fallback.classList.remove('hidden');
     }
 
+    let receptionWatchdogTimer = null;
+    let lastReceptionContext = 'general';
+
+    function buildReceptionUrl(contextKey) {
+      const baseUrl = 'https://recepcionista-virtual.onrender.com/w/dento-decodificacion?wa=5493517713663';
+      return contextKey ? `${baseUrl}&ctx=${encodeURIComponent(contextKey)}` : baseUrl;
+    }
+
+    function showReceptionFallback(msg) {
+      const statusText = document.getElementById('virtual-reception-status-text');
+      const fallback = document.getElementById('virtual-reception-fallback');
+      const frame = document.getElementById('virtual-reception-frame');
+      if (statusText) statusText.textContent = msg || 'Acceso directo listo.';
+      if (fallback) fallback.classList.remove('hidden');
+      if (frame) frame.classList.add('hidden');
+    }
+
     function openVirtualReception(contextKey) {
       const modal = document.getElementById('virtual-reception-modal');
       if (!modal) return;
@@ -1643,54 +1659,60 @@
       const frame = document.getElementById('virtual-reception-frame');
       const directLink = document.getElementById('virtual-reception-direct-link');
       const fallbackLink = document.getElementById('virtual-reception-fallback-link');
-      const fallback = document.getElementById('virtual-reception-fallback');
-      const statusText = document.getElementById('virtual-reception-status-text');
 
       if (directLink) directLink.setAttribute('href', targetUrl);
       if (fallbackLink) fallbackLink.setAttribute('href', targetUrl);
-      if (fallback) fallback.classList.add('hidden');
-      if (statusText) statusText.textContent = 'Conectando con Admisiones IDEO...';
 
-      if (receptionWatchdogTimer) clearTimeout(receptionWatchdogTimer);
-
-      if (frame) {
-        frame.onload = function () {
-          if (receptionWatchdogTimer) clearTimeout(receptionWatchdogTimer);
-          if (statusText) statusText.textContent = 'Asistente de Admisiones listo.';
-        };
-        frame.onerror = function () {
-          if (receptionWatchdogTimer) clearTimeout(receptionWatchdogTimer);
-          showReceptionFallback('Error al cargar el asistente embebido.');
-        };
-        if (frame.getAttribute('src') !== targetUrl) {
-          frame.setAttribute('src', targetUrl);
-        }
-        receptionWatchdogTimer = setTimeout(function () {
-          showReceptionFallback('La conexión está tardando o cayó dentro del visor.');
-        }, 8000);
+      if (receptionWatchdogTimer) {
+        clearTimeout(receptionWatchdogTimer);
+        receptionWatchdogTimer = null;
       }
-
+      if (frame) {
+        frame.classList.add('hidden');
+        frame.setAttribute('src', 'about:blank');
+      }
+      showReceptionFallback('Acceso directo listo (sin visor roto).');
       modal.classList.remove('hidden');
     }
 
     function retryVirtualReception() {
       const frame = document.getElementById('virtual-reception-frame');
+      const fallback = document.getElementById('virtual-reception-fallback');
+      const statusText = document.getElementById('virtual-reception-status-text');
       const targetUrl = buildReceptionUrl(lastReceptionContext);
-      if (frame) {
-        frame.setAttribute('src', 'about:blank');
-        setTimeout(function () {
-          frame.setAttribute('src', targetUrl);
-          openVirtualReception(lastReceptionContext);
-        }, 120);
-      } else {
-        openVirtualReception(lastReceptionContext);
-      }
+
+      if (!frame) return;
+      if (fallback) fallback.classList.add('hidden');
+      frame.classList.remove('hidden');
+      if (statusText) statusText.textContent = 'Intentando cargar en el recuadro...';
+
+      if (receptionWatchdogTimer) clearTimeout(receptionWatchdogTimer);
+      frame.onload = function () {
+        if (receptionWatchdogTimer) clearTimeout(receptionWatchdogTimer);
+        if (statusText) statusText.textContent = 'Asistente cargado.';
+      };
+      frame.onerror = function () {
+        if (receptionWatchdogTimer) clearTimeout(receptionWatchdogTimer);
+        showReceptionFallback('No se pudo cargar dentro del recuadro; usá la pestaña nueva.');
+      };
+      frame.setAttribute('src', 'about:blank');
+      setTimeout(function () {
+        frame.setAttribute('src', targetUrl);
+      }, 120);
+      receptionWatchdogTimer = setTimeout(function () {
+        showReceptionFallback('El recuadro tardó demasiado o falló; usá la pestaña nueva.');
+      }, 8000);
     }
 
     function closeVirtualReception() {
       if (receptionWatchdogTimer) {
         clearTimeout(receptionWatchdogTimer);
         receptionWatchdogTimer = null;
+      }
+      const frame = document.getElementById('virtual-reception-frame');
+      if (frame) {
+        frame.classList.add('hidden');
+        frame.setAttribute('src', 'about:blank');
       }
       document.getElementById('virtual-reception-modal')?.classList.add('hidden');
     }
