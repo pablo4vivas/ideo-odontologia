@@ -1443,42 +1443,34 @@
 
   <!-- MODAL RECEPCIÓN VIRTUAL -->
   <div id="virtual-reception-modal" class="fixed inset-0 z-50 hidden bg-ideo-azul/80 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4" onclick="if(event.target===this)closeVirtualReception()">
-    <div class="cuadro-degradado-principal rounded-2xl w-full max-w-xl overflow-hidden flex flex-col max-h-[88vh] border border-ideo-marfil/35 shadow-2xl">
+    <div class="cuadro-degradado-principal rounded-2xl w-full max-w-lg overflow-hidden flex flex-col border border-ideo-marfil/35 shadow-2xl">
       <div class="px-4 sm:px-5 py-3.5 flex items-center justify-between gap-3 border-b border-ideo-marfil/20 bg-ideo-azul/75">
         <div>
           <span class="text-[10px] font-semibold uppercase tracking-[0.2em] accent-word">IDEO Odontología</span>
           <h3 class="font-serif text-lg sm:text-xl font-semibold leading-tight">Admisiones IDEO</h3>
         </div>
-        <div class="flex items-center gap-2 shrink-0">
-          <a id="virtual-reception-wa-link" href="https://wa.me/5493517713663" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600/90 text-white border border-emerald-300/40 hover:bg-emerald-500 transition-colors">
-            WhatsApp
-          </a>
-          <button type="button" onclick="closeVirtualReception()" aria-label="Cerrar Admisiones IDEO" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#F5F3EE] text-[#142B4D] border border-[#F5F3EE] hover:bg-[#D8C5F5] transition-colors cursor-pointer">
-            Cerrar ×
-          </button>
-        </div>
+        <button type="button" onclick="closeVirtualReception()" aria-label="Cerrar Admisiones IDEO" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#F5F3EE] text-[#142B4D] border border-[#F5F3EE] hover:bg-[#D8C5F5] transition-colors cursor-pointer">
+          Cerrar ×
+        </button>
       </div>
 
-      <div class="relative p-3 sm:p-4 flex-1 flex flex-col gap-2.5 overflow-hidden">
-        <div id="virtual-reception-status" class="rounded-xl border border-ideo-marfil/20 bg-ideo-azul/55 px-3.5 py-2 text-xs text-ideo-marfil/90 flex items-center justify-between gap-3">
-          <span id="virtual-reception-status-text">Iniciando conversación con la asesora...</span>
-          <a id="virtual-reception-direct-link" href="https://recepcionista-virtual.onrender.com/w/dento-decodificacion?wa=5493517713663" target="_blank" rel="noopener noreferrer" class="underline font-semibold whitespace-nowrap text-ideo-lila hover:text-ideo-marfil">
-            Ampliar chat ↗
+      <div class="p-5 sm:p-6 space-y-4 text-center">
+        <p id="virtual-reception-status-text" class="text-[11px] uppercase tracking-[0.16em] accent-word font-semibold">
+          Atención inmediata · Cohorte 2027
+        </p>
+        <h4 class="font-serif text-2xl font-semibold text-ideo-marfil">
+          Continuá tu admisión con nuestra asesora IA
+        </h4>
+        <p class="text-sm text-ideo-marfil/85 leading-relaxed">
+          Abrí la ventana dedicada de Admisiones IDEO para resolver dudas del programa, preventa y becas, o escribinos directo por WhatsApp.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
+          <a id="virtual-reception-direct-link" href="https://recepcionista-virtual.onrender.com/w/dento-decodificacion?wa=5493517713663" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-semibold bg-[#F5F3EE] text-[#142B4D] hover:bg-[#D8C5F5] transition-colors">
+            Abrir chat de Admisiones ↗
           </a>
-        </div>
-
-        <iframe id="virtual-reception-frame" src="about:blank" title="Admisiones IDEO" allow="microphone; autoplay; clipboard-write" style="width:100%;height:520px;max-height:70vh;border:0;border-radius:16px;background:#0f1d33"></iframe>
-
-        <div id="virtual-reception-fallback" class="hidden rounded-xl border border-ideo-marfil/25 bg-ideo-azul/85 p-5 text-center space-y-3">
-          <p class="text-sm font-semibold text-ideo-marfil">Continuá tu admisión en un clic</p>
-          <div class="flex flex-wrap items-center justify-center gap-2.5 pt-1">
-            <a id="virtual-reception-fallback-link" href="https://recepcionista-virtual.onrender.com/w/dento-decodificacion?wa=5493517713663" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-lg text-xs font-semibold bg-[#F5F3EE] text-[#142B4D] hover:bg-[#D8C5F5] transition-colors">
-              Abrir chat de Admisiones ↗
-            </a>
-            <a href="https://wa.me/5493517713663" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white hover:bg-emerald-500 transition-colors">
-              Hablar por WhatsApp
-            </a>
-          </div>
+          <a id="virtual-reception-wa-link" href="https://wa.me/5493517713663" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-semibold bg-emerald-600 text-white hover:bg-emerald-500 transition-colors">
+            Hablar por WhatsApp
+          </a>
         </div>
       </div>
     </div>
@@ -1615,7 +1607,6 @@
       if (closeIcon) closeIcon.classList.toggle('hidden', !isHidden);
     }
 
-    let receptionWatchdogTimer = null;
     let lastReceptionContext = 'general';
 
     function buildReceptionUrl(contextKey) {
@@ -1623,71 +1614,30 @@
       return contextKey ? `${baseUrl}&ctx=${encodeURIComponent(contextKey)}` : baseUrl;
     }
 
-    function showReceptionFallback() {
-      const statusText = document.getElementById('virtual-reception-status-text');
-      const fallback = document.getElementById('virtual-reception-fallback');
-      const frame = document.getElementById('virtual-reception-frame');
-      if (statusText) statusText.textContent = 'Chat listo para abrir';
-      if (frame) frame.classList.add('hidden');
-      if (fallback) fallback.classList.remove('hidden');
-    }
-
     function openVirtualReception(contextKey) {
       const modal = document.getElementById('virtual-reception-modal');
       if (!modal) return;
       lastReceptionContext = contextKey || 'general';
       const targetUrl = buildReceptionUrl(lastReceptionContext);
-
-      const frame = document.getElementById('virtual-reception-frame');
-      const fallback = document.getElementById('virtual-reception-fallback');
-      const statusText = document.getElementById('virtual-reception-status-text');
       const directLink = document.getElementById('virtual-reception-direct-link');
-      const fallbackLink = document.getElementById('virtual-reception-fallback-link');
+      const statusText = document.getElementById('virtual-reception-status-text');
 
       if (directLink) directLink.setAttribute('href', targetUrl);
-      if (fallbackLink) fallbackLink.setAttribute('href', targetUrl);
-      if (fallback) fallback.classList.add('hidden');
-      if (statusText) statusText.textContent = 'Iniciando conversación con la asesora...';
-
-      if (receptionWatchdogTimer) {
-        clearTimeout(receptionWatchdogTimer);
-        receptionWatchdogTimer = null;
+      if (statusText) {
+        const labels = {
+          masterclass: 'Masterclass y preventa · Cohorte 2027',
+          beca: 'Postulación a beca · Cohorte 2027',
+          cuotas: 'Plan en cuotas · Cohorte 2027',
+          contado: 'Pago de contado · Cohorte 2027',
+          grupos: 'Inscripción grupal · Cohorte 2027',
+          programa: 'Programa académico · Cohorte 2027'
+        };
+        statusText.textContent = labels[lastReceptionContext] || 'Atención inmediata · Cohorte 2027';
       }
-
       modal.classList.remove('hidden');
-
-      if (frame) {
-        frame.classList.remove('hidden');
-        frame.onload = function () {
-          if (receptionWatchdogTimer) clearTimeout(receptionWatchdogTimer);
-          if (statusText) statusText.textContent = 'Asesora de Admisiones conectada';
-        };
-        frame.onerror = function () {
-          if (receptionWatchdogTimer) clearTimeout(receptionWatchdogTimer);
-          showReceptionFallback();
-        };
-        frame.setAttribute('src', 'about:blank');
-        setTimeout(function () {
-          if (!modal.classList.contains('hidden')) {
-            frame.setAttribute('src', targetUrl);
-          }
-        }, 80);
-        receptionWatchdogTimer = setTimeout(function () {
-          showReceptionFallback();
-        }, 9000);
-      }
     }
 
     function closeVirtualReception() {
-      if (receptionWatchdogTimer) {
-        clearTimeout(receptionWatchdogTimer);
-        receptionWatchdogTimer = null;
-      }
-      const frame = document.getElementById('virtual-reception-frame');
-      if (frame) {
-        frame.classList.add('hidden');
-        frame.setAttribute('src', 'about:blank');
-      }
       document.getElementById('virtual-reception-modal')?.classList.add('hidden');
     }
 
