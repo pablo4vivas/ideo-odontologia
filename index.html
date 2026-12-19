@@ -836,14 +836,6 @@
       <button onclick="navigateTo('guia'); toggleMobileMenu();" class="block w-full text-left py-2.5 px-3 rounded-lg text-sm font-medium text-ideo-azul hover:bg-ideo-superficie">Guía PDF</button>
     </div>
   </header>
-  <nav id="ideo-mobile-section-strip" aria-label="Secciones" class="md:hidden sticky top-[64px] z-30 w-full bg-[#F5F3EE]/95 backdrop-blur-sm border-b border-[#142B4D]/15 px-3 py-2 flex items-center gap-2 overflow-x-auto whitespace-nowrap">
-    <button type="button" onclick="navigateTo('inicio')" class="px-3 py-1 rounded-full text-xs font-semibold bg-[#142B4D]/10 text-[#142B4D] shrink-0">Inicio</button>
-    <button type="button" onclick="navigateTo('formacion')" class="px-3 py-1 rounded-full text-xs font-semibold bg-[#142B4D]/10 text-[#142B4D] shrink-0">Formación</button>
-    <button type="button" onclick="navigateTo('docentes')" class="px-3 py-1 rounded-full text-xs font-semibold bg-[#142B4D]/10 text-[#142B4D] shrink-0">Dra. Elvira</button>
-    <button type="button" onclick="navigateTo('metodo')" class="px-3 py-1 rounded-full text-xs font-semibold bg-[#142B4D]/10 text-[#142B4D] shrink-0">Método</button>
-    <button type="button" onclick="navigateTo('masterclass')" class="px-3 py-1 rounded-full text-xs font-semibold bg-[#142B4D]/10 text-[#142B4D] shrink-0">Masterclass</button>
-    <button type="button" onclick="navigateTo('guia')" class="px-3 py-1 rounded-full text-xs font-semibold bg-[#142B4D]/10 text-[#142B4D] shrink-0">Guía PDF</button>
-  </nav>
 
   <main class="relative z-10">
 
@@ -1758,5 +1750,28 @@
     startEntryAnimation();
   </script>
 <script id="ideo-doc-hook">(function(){var f=window.navigateTo;if(typeof f==="function"){window.navigateTo=function(k){f(k);var x=String(k||"").replace(/^page-/i,"").toLowerCase();if(x==="metodo"||x==="cuerpo-profesoral"||x==="docentes"){try{if(typeof window.renderFaculty==="function")window.renderFaculty();}catch(e){}try{if(typeof window.hydrateLocalMedia==="function")window.hydrateLocalMedia();}catch(e){}}};}})();</script>
+<button id="ideo-mobile-fab" type="button" onclick="openVirtualReception('general')" aria-label="Admisiones IDEO" class="md:hidden fixed bottom-4 right-4 z-40 px-4 py-2.5 rounded-full text-xs font-semibold bg-[#4C2A85] text-[#F5F3EE] border border-[#D8C5F5]/60 shadow-xl opacity-0 pointer-events-none translate-y-3 transition-all duration-200 cursor-pointer">
+    Admisiones IDEO →
+  </button>
+  <script id="ideo-mobile-fab-scroll">
+  (function(){
+    var fab = document.getElementById('ideo-mobile-fab');
+    if (!fab) return;
+    function syncFab(){
+      if (window.innerWidth >= 768) {
+        fab.classList.add('opacity-0', 'pointer-events-none', 'translate-y-3');
+        return;
+      }
+      if ((window.scrollY || 0) > 140) {
+        fab.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-3');
+      } else {
+        fab.classList.add('opacity-0', 'pointer-events-none', 'translate-y-3');
+      }
+    }
+    window.addEventListener('scroll', syncFab, { passive: true });
+    window.addEventListener('resize', syncFab, { passive: true });
+    syncFab();
+  })();
+  </script>
 </body>
 </html>
