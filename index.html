@@ -683,6 +683,34 @@
       width: 100%;
       max-width: 100vw;
       box-sizing: border-box;
+      overflow-x: clip;
+    }
+    header > div, header nav {
+      max-width: 100%;
+      min-width: 0;
+    }
+    @media (max-width: 767px) {
+      header a[href="#inicio"], header .brand-wrap, header [class*="brand"] {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      header button[onclick*="toggleMobileMenu"],
+      header #mobile-menu-btn,
+      header [aria-label*="menú" i],
+      header [aria-label*="menu" i] {
+        display: inline-flex !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        flex-shrink: 0 !important;
+      }
+      header button[onclick*="openVirtualReception"],
+      header a[onclick*="openVirtualReception"] {
+        white-space: nowrap !important;
+        padding-left: 0.65rem !important;
+        padding-right: 0.65rem !important;
+        font-size: 0.75rem !important;
+        flex-shrink: 0 !important;
+      }
     }
     main, section, .max-w-6xl, .max-w-7xl, .cuadro-degradado-principal, .cuadro-degradado-marfil {
       box-sizing: border-box;
@@ -808,6 +836,14 @@
       <button onclick="navigateTo('guia'); toggleMobileMenu();" class="block w-full text-left py-2.5 px-3 rounded-lg text-sm font-medium text-ideo-azul hover:bg-ideo-superficie">Guía PDF</button>
     </div>
   </header>
+  <nav id="ideo-mobile-section-strip" aria-label="Secciones" class="md:hidden sticky top-[64px] z-30 w-full bg-[#F5F3EE]/95 backdrop-blur-sm border-b border-[#142B4D]/15 px-3 py-2 flex items-center gap-2 overflow-x-auto whitespace-nowrap">
+    <button type="button" onclick="navigateTo('inicio')" class="px-3 py-1 rounded-full text-xs font-semibold bg-[#142B4D]/10 text-[#142B4D] shrink-0">Inicio</button>
+    <button type="button" onclick="navigateTo('formacion')" class="px-3 py-1 rounded-full text-xs font-semibold bg-[#142B4D]/10 text-[#142B4D] shrink-0">Formación</button>
+    <button type="button" onclick="navigateTo('docentes')" class="px-3 py-1 rounded-full text-xs font-semibold bg-[#142B4D]/10 text-[#142B4D] shrink-0">Dra. Elvira</button>
+    <button type="button" onclick="navigateTo('metodo')" class="px-3 py-1 rounded-full text-xs font-semibold bg-[#142B4D]/10 text-[#142B4D] shrink-0">Método</button>
+    <button type="button" onclick="navigateTo('masterclass')" class="px-3 py-1 rounded-full text-xs font-semibold bg-[#142B4D]/10 text-[#142B4D] shrink-0">Masterclass</button>
+    <button type="button" onclick="navigateTo('guia')" class="px-3 py-1 rounded-full text-xs font-semibold bg-[#142B4D]/10 text-[#142B4D] shrink-0">Guía PDF</button>
+  </nav>
 
   <main class="relative z-10">
 
