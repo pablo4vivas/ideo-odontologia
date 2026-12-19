@@ -674,6 +674,31 @@
       color: #7E22CE !important;
     }
 </style>
+  <style id="ideo-responsive-guard">
+    html, body {
+      max-width: 100%;
+      overflow-x: clip;
+    }
+    body > header, header {
+      width: 100%;
+      max-width: 100vw;
+      box-sizing: border-box;
+    }
+    main, section, .max-w-6xl, .max-w-7xl, .cuadro-degradado-principal, .cuadro-degradado-marfil {
+      box-sizing: border-box;
+      max-width: 100%;
+    }
+    @media (max-width: 640px) {
+      .cuadro-degradado-principal, .cuadro-degradado-marfil {
+        margin-left: auto !important;
+        margin-right: auto !important;
+        width: calc(100% - 0.25rem) !important;
+      }
+      .grid > *, .flex > * {
+        min-width: 0;
+      }
+    }
+  </style>
 </head>
 <body class="selection:bg-ideo-violeta selection:text-ideo-marfil">
 
