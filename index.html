@@ -783,39 +783,13 @@
       filter: hue-rotate(-8deg) saturate(0.85) !important;
     }
   </style>
-  <style id="ideo-masterclass-glow-fix">
-    #ideo-brand-palette-manual .cuadro-degradado-principal,
-    #ideo-brand-palette-manual .cuadro-degradado-marfil,
-    .cuadro-degradado-principal,
-    .cuadro-degradado-marfil {
-      box-shadow: 0 24px 68px -14px rgba(58, 38, 107, 0.55), 0 0 90px -18px rgba(20, 43, 77, 0.45) !important;
-    }
-    section[id*="masterclass" i] [class*="blur" i],
-    section[id*="masterclass" i] [class*="glow" i],
-    section[id*="masterclass" i] [class*="halo" i],
-    section[id*="masterclass" i] [class*="destello" i],
-    main > section:first-of-type [class*="blur" i],
-    main > section:first-of-type [class*="glow" i],
-    main > section:first-of-type [class*="halo" i],
-    main > section:first-of-type [class*="destello" i] {
-      background: radial-gradient(circle at 50% 45%, rgba(107, 63, 160, 0.52), rgba(58, 38, 107, 0.36) 55%, rgba(20, 43, 77, 0) 78%) !important;
-      opacity: 0.92 !important;
-      filter: blur(42px) saturate(1.1) !important;
-    }
-    section[id*="masterclass" i] .cuadro-degradado-principal::before,
-    section[id*="masterclass" i] .cuadro-degradado-marfil::before,
-    main > section:first-of-type .cuadro-degradado-principal::before,
-    main > section:first-of-type .cuadro-degradado-marfil::before {
-      content: "";
-      position: absolute;
-      inset: -18px;
-      z-index: -1;
-      border-radius: inherit;
-      background: radial-gradient(ellipse at center, rgba(107, 63, 160, 0.42), rgba(58, 38, 107, 0.28) 58%, rgba(20, 43, 77, 0) 78%);
-      filter: blur(28px);
-      pointer-events: none;
-    }
-  </style>
+<meta name="description" content="Formación en Ozonoterapia Odontológica de 180 horas, con aval de la UCV y AMAO, dirigida por la Dra. Elvira Rosas Alvarado. Cohorte 2027.">
+<link rel="canonical" href="https://www.ideoodontologia.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IDEO Odontología · Formación en Ozonoterapia Odontológica">
+<meta property="og:description" content="180 horas, aval UCV y AMAO, dirigida por la Dra. Elvira Rosas Alvarado. Preventa hasta el 10 de enero de 2027.">
+<meta property="og:url" content="https://www.ideoodontologia.com/">
+<meta property="og:image" content="https://www.ideoodontologia.com/DRA%20ELVIRA.jpg">
 </head>
 <body class="selection:bg-ideo-violeta selection:text-ideo-marfil">
 
@@ -891,7 +865,7 @@
         </div>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-5 xl:gap-8 text-sm xl:text-[15px] font-medium text-ideo-cuerpo">
+      <nav class="hidden xl:flex items-center gap-5 xl:gap-8 text-sm xl:text-[15px] font-medium text-ideo-cuerpo">
         <button data-nav="inicio" onclick="navigateTo('inicio')" class="nav-link-ideo active-nav py-1.5 hover:text-ideo-azul transition-colors whitespace-nowrap shrink-0">Inicio</button>
         <button data-nav="ozonoterapia" onclick="navigateTo('ozonoterapia')" class="nav-link-ideo py-1.5 hover:text-ideo-azul transition-colors whitespace-nowrap shrink-0">Formación Ozonoterapia</button>
         <button data-nav="elvira" onclick="navigateTo('elvira')" class="nav-link-ideo py-1.5 hover:text-ideo-azul transition-colors whitespace-nowrap shrink-0">Dra. Elvira Rosas</button>
@@ -905,7 +879,7 @@
           <span>Admisiones IDEO</span>
           <span>→</span>
         </button>
-        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Abrir menú" class="lg:hidden p-2.5 rounded-lg border border-ideo-linea text-ideo-azul hover:border-ideo-violeta">
+        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Abrir menú" class="xl:hidden p-2.5 rounded-lg border border-ideo-linea text-ideo-azul hover:border-ideo-violeta">
           <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16" />
           </svg>
@@ -916,7 +890,7 @@
       </div>
     </div>
 
-    <div id="mobile-menu" class="hidden lg:hidden border-t border-ideo-linea bg-ideo-marfil px-5 py-4 space-y-2">
+    <div id="mobile-menu" class="hidden xl:hidden border-t border-ideo-linea bg-ideo-marfil px-5 py-4 space-y-2">
       <button onclick="navigateTo('inicio'); toggleMobileMenu();" class="block w-full text-left py-2.5 px-3 rounded-lg text-sm font-medium text-ideo-azul hover:bg-ideo-superficie">Inicio</button>
       <button onclick="navigateTo('ozonoterapia'); toggleMobileMenu();" class="block w-full text-left py-2.5 px-3 rounded-lg text-sm font-medium text-ideo-azul hover:bg-ideo-superficie">Formación Ozonoterapia</button>
       <button onclick="navigateTo('elvira'); toggleMobileMenu();" class="block w-full text-left py-2.5 px-3 rounded-lg text-sm font-medium text-ideo-azul hover:bg-ideo-superficie">Dra. Elvira Rosas</button>
@@ -933,31 +907,24 @@
       <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-8 pb-2">
         <div class="relative group">
           <!-- Brillo fluor trasero con colores de marca -->
-          <div class="pointer-events-none absolute -inset-2 sm:-inset-3 rounded-3xl opacity-80 blur-2xl" style="background: linear-gradient(120deg, rgba(168, 85, 247, 0.72), rgba(217, 70, 239, 0.65), rgba(124, 58, 237, 0.75), rgba(192, 132, 252, 0.65));"></div>
-          <div class="pointer-events-none absolute -inset-0.5 rounded-2xl opacity-90 blur-sm" style="background: linear-gradient(135deg, rgba(232, 121, 249, 0.85), rgba(139, 92, 246, 0.85), rgba(192, 132, 252, 0.85));"></div>
-
-          <div onclick="iluminarCuadro(this)" class="relative card-iluminable cuadro-degradado-principal grid grid-cols-1 lg:grid-cols-12 gap-8 items-center rounded-2xl p-6 sm:p-9 cursor-pointer border border-fuchsia-300/80" style="box-shadow: 0 0 36px rgba(217, 70, 239, 0.50), 0 0 78px rgba(139, 92, 246, 0.36);">
+          <div onclick="iluminarCuadro(this)" class="relative card-iluminable cuadro-degradado-principal grid grid-cols-1 lg:grid-cols-12 gap-8 items-center rounded-2xl p-6 sm:p-9 cursor-pointer border border-fuchsia-300/80">
             <div class="lg:col-span-7 space-y-5">
-              <div class="overflow-hidden relative flex flex-wrap items-center gap-2.5" style="box-shadow:0 0 0 1px rgba(216,197,245,0.45),0 18px 55px -12px rgba(216,197,245,0.38)">
-        <div aria-hidden="true" class="pointer-events-none absolute inset-0 z-0" style="background:radial-gradient(240px 150px at 0% 0%, rgba(216,197,245,0.42), transparent 70%),radial-gradient(220px 140px at 100% 0%, rgba(245,243,238,0.34), transparent 72%),radial-gradient(220px 140px at 0% 100%, rgba(245,243,238,0.28), transparent 72%),radial-gradient(260px 160px at 100% 100%, rgba(216,197,245,0.40), transparent 70%);"></div>
-                <span class="text-[11px] font-semibold uppercase tracking-[0.2em] accent-word"></span>
-                <span class="text-[11px] font-semibold uppercase tracking-[0.14em] px-3 py-1 rounded-full bg-fuchsia-400/25 text-fuchsia-100 border border-fuchsia-300/70" style="box-shadow: 0 0 18px rgba(232, 121, 249, 0.60);">Preventa hasta el 10 de Enero del 2027</span>
-              </div>
+              <span class="etiqueta inline-block text-[11px] font-semibold uppercase tracking-[0.14em] px-3 py-1 rounded-full">Preventa hasta el 10 de enero de 2027</span>
 
               <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold leading-[1.1]">
                 Masterclass de <span class="accent-word italic font-normal">Ozonoterapia</span> Odontológica
               </h2>
 
               <p class="text-sm sm:text-base leading-relaxed">
-                El encuentro introductorio ideal para conocer por dentro nuestra formación de <strong>180 horas académicas</strong>: cómo se articulan los protocolos clínicos de ozonoterapia con la evidencia científica y el enfoque integrativo de <strong>Dento Decodificación</strong>, dirigida por la Dra. Elvira Rosas Alvarado.
+                El encuentro introductorio ideal para conocer por dentro nuestra formación de <strong>180 horas académicas</strong>: cómo se articulan los protocolos clínicos de ozonoterapia con la evidencia científica y el enfoque clínico integral de <strong>Dento Decodificación</strong>, dirigida por la Dra. Elvira Rosas Alvarado.
               </p>
 
               <p class="text-xs sm:text-sm leading-relaxed text-ideo-marfil/90">
-                Durante la sesión vas a ver la hoja de ruta completa de módulos, las aplicaciones prácticas en consulta, las condiciones de preventa y el proceso para <strong>postular a una beca</strong> según disponibilidad de la cohorte, con acompañamiento directo desde Admisiones IDEO.
+                Durante la sesión verás la hoja de ruta completa de módulos, las aplicaciones prácticas en consulta, las condiciones de preventa y el proceso para <strong>postular a una beca</strong> según disponibilidad de la cohorte, con acompañamiento directo desde Admisiones IDEO.
               </p>
 
               <div class="flex flex-wrap items-center gap-3.5 pt-1">
-                <button onclick="event.stopPropagation(); openVirtualReception('masterclass')" class="btn-slide btn-slide-violeta px-6 py-3.5 rounded-lg text-sm flex items-center gap-2.5" style="box-shadow: 0 0 26px rgba(217, 70, 239, 0.65);">
+                <button onclick="event.stopPropagation(); openVirtualReception('masterclass')" class="btn-slide btn-slide-violeta px-6 py-3.5 rounded-lg text-sm flex items-center gap-2.5">
                   <span>Solicitar acceso en Admisiones IDEO</span>
                   <span class="btn-arrow">→</span>
                 </button>
@@ -969,7 +936,7 @@
             </div>
 
             <div class="lg:col-span-5">
-              <div class="aspect-[16/11] rounded-xl overflow-hidden border border-fuchsia-300/70 bg-ideo-superficie" style="box-shadow: 0 0 32px rgba(192, 132, 252, 0.60);">
+              <div class="aspect-[16/11] rounded-xl overflow-hidden border border-fuchsia-300/70 bg-ideo-superficie">
                 <img src="/assets/media/cronopios/2.jpg" alt="Masterclass de Ozonoterapia Odontológica" class="w-full h-full object-cover" />
               </div>
             </div>
@@ -982,7 +949,7 @@
             <div class="space-y-5">
               <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-ideo-marfil/35 bg-ideo-marfil/15 text-ideo-marfil text-[11px] font-semibold uppercase tracking-[0.16em]">
                 <span class="w-1.5 h-1.5 rounded-full bg-ideo-lila"></span>
-                Formación Clínica · Cohorte 2027
+                Cohorte 2027 · Inicio 21 de enero
               </div>
 
               <h1 class="font-serif text-4xl sm:text-5xl xl:text-[3.4rem] font-semibold leading-[1.06] tracking-tight">
@@ -1067,7 +1034,7 @@
               <ul class="space-y-2.5 text-sm border-t border-b border-ideo-marfil/20 py-4">
                 <li class="flex items-start gap-2.5">
                   <span class="accent-word font-bold mt-0.5"></span>
-                  <span><strong>Preventa activa hasta el 21 de diciembre</strong> con condiciones preferenciales.</span>
+                  <span><strong>Preventa activa hasta el 10 de enero de 2027</strong> con condiciones preferenciales.</span>
                 </li>
                 <li class="flex items-start gap-2.5">
                   <span class="accent-word font-bold mt-0.5"></span>
@@ -1145,7 +1112,7 @@
         <div class="mb-5">
           <p class="text-[11px] font-semibold uppercase tracking-[0.16em] accent-word">Comunidad y Experiencia</p>
           <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ideo-azul mt-1">Experiencias</h2>
-          <p class="text-xs sm:text-sm text-ideo-muted mt-1">Pasa el cursor sobre una foto para ver la vista previa mediana.</p>
+          <p class="text-xs sm:text-sm text-ideo-muted mt-1">Toca una foto para verla en grande.</p>
         </div>
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           <div class="lg:col-span-7 grid grid-cols-5 gap-2.5 sm:gap-3">
@@ -1262,7 +1229,7 @@
               <p class="text-xs sm:text-sm">Filtra los ejes formativos según el área clínica o académica de tu interés.</p>
             </div>
             <div class="flex flex-wrap gap-2" id="syllabus-filters">
-              <button data-filter="todos" onclick="filterSyllabus('todos')" class="syllabus-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-ideo-marfil text-ideo-azul">Todos los ejes</button>
+              <button data-filter="todos" onclick="filterSyllabus('todos')" class="syllabus-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-ideo-marfil text-ideo-azul activo">Todos los ejes</button>
               <button data-filter="fundamentos" onclick="filterSyllabus('fundamentos')" class="syllabus-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-ideo-marfil/15 text-ideo-marfil border border-ideo-marfil/35 hover:bg-ideo-marfil/25">Fundamentos y ozono</button>
               <button data-filter="clinica" onclick="filterSyllabus('clinica')" class="syllabus-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-ideo-marfil/15 text-ideo-marfil border border-ideo-marfil/35 hover:bg-ideo-marfil/25">Clínica odontológica</button>
               <button data-filter="integral" onclick="filterSyllabus('integral')" class="syllabus-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-ideo-marfil/15 text-ideo-marfil border border-ideo-marfil/35 hover:bg-ideo-marfil/25">Visión integral y práctica</button>
@@ -1276,7 +1243,7 @@
         <div id="seccion-inversion-ozono" class="space-y-6">
           <div class="max-w-3xl space-y-2">
             <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.2em] text-ideo-violeta bg-ideo-superficie px-3 py-1 rounded-full border border-ideo-violeta/30">
-              Preventa activa hasta el 21 de diciembre
+              Preventa activa hasta el 10 de enero de 2027
             </span>
             <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ideo-azul leading-tight">
               Modalidades de inversión, <span class="italic font-normal text-ideo-violeta">cuotas</span> y becas
@@ -1298,9 +1265,9 @@
 
             <div onclick="iluminarCuadro(this)" class="card-iluminable cuadro-degradado-marfil rounded-2xl p-6 flex flex-col justify-between space-y-5 cursor-pointer">
               <div class="space-y-2.5">
-                <span class="text-[11px] font-semibold uppercase tracking-[0.16em] accent-word">Preventa hasta 21 dic</span>
+                <span class="text-[11px] font-semibold uppercase tracking-[0.16em] accent-word">Preventa hasta el 10 de enero</span>
                 <h3 class="font-serif text-2xl font-semibold">Pago de Contado</h3>
-                <p class="text-sm leading-relaxed">Condición preferencial por pago único vigente durante el período de Preventa hasta el 10 de Enero del 2027.</p>
+                <p class="text-sm leading-relaxed">Condición preferencial por pago único vigente durante el período de preventa, hasta el 10 de enero de 2027.</p>
               </div>
               <button onclick="event.stopPropagation(); openVirtualReception('contado')" class="btn-slide btn-slide-violeta w-full py-3 px-4 rounded-lg text-xs flex items-center justify-center gap-2">
                 <span>Solicitar detalle contado</span>
@@ -1334,7 +1301,7 @@
           </div>
         </div>
 
-        <div class="pt-6 space-y-6"><div><span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-ideo-violeta">Cuerpo Profesoral</span><h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ideo-azul mt-1">Docentes y disertantes <span class="italic font-normal text-ideo-violeta">invitados</span></h2></div><div id="faculty-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div></div>
+        <div class="pt-6 space-y-6"><div><span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-ideo-violeta">Cuerpo Profesoral</span><h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ideo-azul mt-1">Docentes y disertantes <span class="italic font-normal text-ideo-violeta">invitados</span></h2></div><div id="faculty-grid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5"></div></div>
       </div>
     </section>
 
@@ -1433,7 +1400,7 @@
             </div>
             <div class="lg:col-span-7 space-y-4 text-sm sm:text-base text-ideo-muted leading-relaxed">
               <p>
-                La propuesta formativa y clínica tiene su raíz en la trayectoria de la <strong class="text-ideo-azul">Dra. Elvira Rosas</strong>, odontóloga con más de 30 años de experiencia desde Córdoba Capital, Argentina, cuya labor nació de la necesidad de integrar un enfoque más holístico en el cuidado de la salud bucal, conectando la práctica tradicional con herramientas terapéuticas complementarias.
+                La propuesta formativa y clínica tiene su raíz en la trayectoria de la <strong class="text-ideo-azul">Dra. Elvira Rosas</strong>, odontóloga con más de 30 años de experiencia desde Córdoba Capital, Argentina, cuya labor nació de la necesidad de integrar un enfoque más completo en el cuidado de la salud bucal, conectando la práctica tradicional con herramientas terapéuticas complementarias.
               </p>
               <p>
                 A lo largo de su recorrido en odontología biológica y docencia —incluyendo formaciones y talleres de autoconocimiento, crecimiento personal y yoga—, el enfoque fue articulando conocimientos de <strong class="text-ideo-azul">Psiconeuroinmunología</strong>, <strong class="text-ideo-azul">Ozonoterapia</strong>, <strong class="text-ideo-azul">Liberación de Memoria Celular</strong>, <strong class="text-ideo-azul">Terapia Floral de Bach</strong> y <strong class="text-ideo-azul">Terapia Neural / Odontología Neurofocal</strong>.
@@ -1486,7 +1453,7 @@
               <span class="text-[11px] font-semibold uppercase tracking-[0.18em] accent-word">Marco Clínico y Acompañamiento</span>
               <h4 class="font-serif text-2xl font-semibold">Integración sin obviar el acto odontológico</h4>
               <p class="text-sm leading-relaxed">
-                El enfoque ofrece una mirada integrativa y de acompañamiento individualizado que atiende las dimensiones emocionales y psicoemocionales del consultante, sin menospreciar ni obviar en ningún momento el acto odontológico clínico que corresponda a cada caso.
+                El enfoque ofrece una mirada integral y de acompañamiento individualizado que atiende las dimensiones emocionales y psicoemocionales del consultante, sin menospreciar ni obviar en ningún momento el acto odontológico clínico que corresponda a cada caso.
               </p>
               <p class="text-sm leading-relaxed">
                 De este modo, la lectura simbólica y las herramientas complementarias conviven con la evaluación clínica y los tratamientos odontológicos necesarios, manteniendo claridad profesional en cada etapa del proceso.
@@ -1507,7 +1474,7 @@
               Masterclass de <span class="accent-word italic font-normal">Ozonoterapia</span> Odontológica
             </h1>
             <p class="text-sm sm:text-base leading-relaxed">
-              Conoce cómo se estructura la formación de 180 horas y cómo acceder a la Preventa hasta el 10 de Enero del 2027 o postular a beca.
+              Conoce cómo se estructura la formación de 180 horas y cómo acceder a la preventa hasta el 10 de enero de 2027 o postular a beca.
             </p>
             <button onclick="event.stopPropagation(); openVirtualReception('masterclass')" class="btn-slide btn-slide-violeta px-6 py-3.5 rounded-lg text-sm flex items-center gap-2">
               <span>Solicitar acceso en Admisiones IDEO</span>
@@ -1602,10 +1569,10 @@
           Atención inmediata · Cohorte 2027
         </p>
         <h4 class="font-serif text-2xl font-semibold text-[#142B4D]">
-          Continuá tu admisión con nuestra asesora IA
+          Continúa tu admisión con nuestra asesora virtual
         </h4>
         <p class="text-sm text-[#142B4D] leading-relaxed">
-          Abrí la ventana dedicada de Admisiones IDEO para resolver dudas del programa, preventa y becas, o escribinos directo por WhatsApp.
+          Abre el chat de Admisiones IDEO para resolver dudas del programa, la preventa y las becas, o escríbenos directo por WhatsApp.
         </p>
         <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
           <a id="virtual-reception-direct-link" href="https://recepcionista-virtual.onrender.com/w/dento-decodificacion?wa=5493517713663" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-semibold bg-[#142B4D] text-[#F5F3EE] hover:bg-[#2A1F4D] transition-colors">
@@ -1669,7 +1636,7 @@
       document.querySelectorAll('.syllabus-btn').forEach(btn => {
         const active = btn.dataset.filter === category;
         btn.className = active
-          ? 'syllabus-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-ideo-marfil text-ideo-azul'
+          ? 'syllabus-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-ideo-marfil text-ideo-azul activo'
           : 'syllabus-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-ideo-marfil/15 text-ideo-marfil border border-ideo-marfil/35 hover:bg-ideo-marfil/25';
       });
       renderSyllabus();
@@ -1683,7 +1650,7 @@
           <div class="space-y-3">
             ${doc.realSrc ? `
               <div class="aspect-[4/4.3] rounded-xl overflow-hidden bg-ideo-superficie border border-ideo-marfil/25">
-                <img data-real-src="${doc.realSrc}" alt="${doc.name}" class="${(doc.name.includes('Gregorio') || doc.name.includes('Francisco') || doc.name.includes('Espíndola') || doc.name.includes('Espindola')) ? 'w-full h-full object-contain object-center' : 'w-full h-full object-cover object-top'}" />
+                <img data-real-src="${doc.realSrc}" alt="${doc.name}" class="${(doc.name.includes('Gregorio') || doc.name.includes('Francisco') || doc.name.includes('Espíndola') || doc.name.includes('Espindola')) ? 'w-full h-full object-cover foto-centrada' : 'w-full h-full object-cover object-top'}" />
               </div>
             ` : `
               <div class="rounded-xl bg-ideo-marfil/15 border border-ideo-marfil/25 px-4 py-3 text-xs">
@@ -1862,5 +1829,91 @@
     syncFab();
   })();
   </script>
+<style id="ideo-ajustes-finales">
+/* 1. Sombras: una sola, suave */
+.page-view .rounded-2xl, .page-view .card-iluminable, .page-view .panel-suave-lila { box-shadow: 0 10px 28px -18px rgba(58,38,107,.35) !important; }
+.page-view .cuadro-degradado-principal::before, .page-view .cuadro-degradado-marfil::before { display: none !important; content: none !important; }
+/* 2. Tarjetas: mismo lila en toda la web */
+.page-view .card-iluminable.rounded-xl { background: linear-gradient(145deg,#F3E8FF 0%,#E9D5FF 55%,#DDD6FE 100%) !important; border: 1px solid #C4B5FD !important; }
+#syllabus-grid .card-iluminable.rounded-xl { background: rgba(255,255,255,.65) !important; border-color: #D8C5F5 !important; }
+/* 3. Textos que hoy no se leen */
+.page-view p.accent-word.uppercase, .page-view p.accent-word.text-xs, .page-view span.accent-word.uppercase, .page-view span.text-ideo-violeta.uppercase, .page-view .etiqueta { color: #6B3FA0 !important; }
+.page-view .etiqueta { background: #FFFFFF !important; border: 1px solid #C4B5FD !important; box-shadow: none !important; }
+#guia-pdf-form label { color: #3A266B !important; }
+#guia-pdf-form input { background: #FFFFFF !important; border-color: #C4B5FD !important; }
+.page-view .text-ideo-muted { color: #2E3A4A !important; }
+/* 4. Espacios */
+:root { --esp-seccion: 28px; --esp-tarjeta: 20px; --alto-header: 72px; }
+@media (min-width: 768px) { :root { --esp-seccion: 48px; --esp-tarjeta: 28px; --alto-header: 88px; } }
+header > div:first-child { height: var(--alto-header) !important; }
+.page-view > div { padding-top: var(--esp-seccion) !important; padding-bottom: var(--esp-seccion) !important; }
+#page-inicio > div:first-child { padding-bottom: 0 !important; }
+#page-inicio > div + div { padding-top: var(--esp-tarjeta) !important; }
+.page-view > .space-y-12 > * + *, .page-view > .space-y-10 > * + *, .page-view > .space-y-8 > * + * { margin-top: var(--esp-tarjeta) !important; }
+#seccion-inversion-ozono, #seccion-docentes, #seccion-testimonios { margin-top: var(--esp-seccion) !important; scroll-margin-top: calc(var(--alto-header) + 24px); }
+#inicio-elvira-card { margin-top: var(--esp-tarjeta) !important; }
+/* 5. Pie de página siempre abajo */
+body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+main { flex: 1 0 auto; width: 100%; }
+footer { font-size: 14px !important; }
+footer button, footer a { padding: 6px 0; }
+footer .text-xs { font-size: 14px !important; }
+@media (max-width: 767px) { footer { padding-bottom: 72px; } }
+/* 6. Docentes */
+#faculty-grid { grid-template-columns: repeat(2, minmax(0,1fr)) !important; gap: 12px !important; }
+#faculty-grid img { width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: center top !important; }
+#faculty-grid img.foto-centrada { object-position: center 45% !important; }
+@media (max-width: 767px) { #faculty-grid > :first-child { grid-column: 1 / -1; } #faculty-grid > * { padding: 12px !important; } }
+@media (min-width: 768px) { #faculty-grid { grid-template-columns: repeat(3, minmax(0,1fr)) !important; gap: 20px !important; } }
+@media (min-width: 1280px) { #faculty-grid { grid-template-columns: repeat(5, minmax(0,1fr)) !important; } }
+/* 7. Estados activos */
+.nav-link-ideo { border-bottom: 2px solid transparent; }
+.nav-link-ideo.active-nav { color: #6B3FA0; border-bottom-color: #6B3FA0; }
+.page-view .syllabus-btn.activo, .page-view .syllabus-btn.activo:hover { background: #6B3FA0 !important; color: #FFFFFF !important; border-color: #6B3FA0 !important; }
+/* 8. WhatsApp legible */
+#virtual-reception-modal a[href*="wa.me"] { background-color: #0B7A43 !important; border-color: #0B7A43 !important; }
+/* 9. Letra minima */
+.page-view p.text-xs { font-size: 14px !important; line-height: 1.55 !important; }
+.page-view button.text-xs, .page-view .btn-slide.text-xs { font-size: 14px !important; min-height: 44px; }
+</style>
+<script id="ideo-ajustes-js">
+(function () {
+  var vista = false;
+  try { vista = sessionStorage.getItem('ideo-carga') === '1'; sessionStorage.setItem('ideo-carga', '1'); } catch (e) {}
+  clearTimeout(window.__ideoEntryTimer);
+  setTimeout(closeEntryOverlay, vista ? 0 : 1400);
+
+  var paginas = ['inicio', 'ozonoterapia', 'elvira', 'metodo', 'masterclass', 'guia'];
+  var irA = window.navigateTo;
+  window.navigateTo = function (id) {
+    irA(id);
+    if (location.hash !== '#' + id) history.pushState(null, '', '#' + id);
+  };
+  function abrirDesdeEnlace() {
+    var id = location.hash.replace('#', '');
+    irA(paginas.indexOf(id) > -1 ? id : 'inicio');
+  }
+  window.addEventListener('popstate', abrirDesdeEnlace);
+  if (location.hash) abrirDesdeEnlace();
+
+  var mensajes = {
+    general: 'IDEO',
+    masterclass: 'MASTERCLASS',
+    beca: 'IDEO. Quiero postular a una beca.',
+    cuotas: 'IDEO. Quiero información del plan en cuotas.',
+    contado: 'IDEO. Quiero información del pago de contado.',
+    grupos: 'IDEO. Quiero información de la inscripción grupal.',
+    programa: 'IDEO. Quiero información del programa.',
+    guia: 'IDEO. Quiero recibir la Guía PDF del programa 2027.'
+  };
+  var abrir = window.openVirtualReception;
+  window.openVirtualReception = function (motivo) {
+    abrir(motivo);
+    var enlace = document.getElementById('virtual-reception-wa-link');
+    if (enlace) enlace.href = 'https://wa.me/5493517713663?text=' + encodeURIComponent(mensajes[motivo] || mensajes.general);
+  };
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeVirtualReception(); });
+})();
+</script>
 </body>
 </html>
