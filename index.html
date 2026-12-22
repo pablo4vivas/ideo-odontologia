@@ -742,8 +742,8 @@
     [id*="reception" i] button[onclick*="recepcionista-virtual.onrender.com"],
     [class*="modal" i] a[href*="recepcionista-virtual.onrender.com"],
     [class*="modal" i] button[onclick*="recepcionista-virtual.onrender.com"] {
-      background-color: #4C2A85 !important;
-      border-color: #4C2A85 !important;
+      background-color: #6B3FA0 !important;
+      border-color: #6B3FA0 !important;
       color: #F5F3EE !important;
     }
     [id*="admisiones" i] a[href*="wa.me"],
@@ -755,6 +755,32 @@
       background-color: #25D366 !important;
       border-color: #25D366 !important;
       color: #FFFFFF !important;
+    }
+  </style>
+  <style id="ideo-brand-palette-manual">
+    :root {
+      --ideo-azul: #142B4D;
+      --ideo-violeta: #6B3FA0;
+      --ideo-violeta-luz: #8053BA;
+      --ideo-violeta-profundo: #3A266B;
+      --ideo-marfil: #F5F3EE;
+      --ideo-lila-claro: #D8C5F5;
+      --ideo-lila-tarjeta: #E9D5FF;
+      --ideo-azul-noche: #1E1B4B;
+    }
+    #ideo-mobile-fab {
+      background-color: #6B3FA0 !important;
+      border-color: #D8C5F5 !important;
+      color: #FFFFFF !important;
+    }
+    .cuadro-degradado-principal,
+    .cuadro-degradado-marfil {
+      box-shadow: 0 18px 45px -18px rgba(58, 38, 107, 0.28) !important;
+    }
+    [id*="destello" i],
+    [class*="destello" i] {
+      opacity: 0.35 !important;
+      filter: hue-rotate(-8deg) saturate(0.85) !important;
     }
   </style>
 </head>
@@ -1780,7 +1806,7 @@
     startEntryAnimation();
   </script>
 <script id="ideo-doc-hook">(function(){var f=window.navigateTo;if(typeof f==="function"){window.navigateTo=function(k){f(k);var x=String(k||"").replace(/^page-/i,"").toLowerCase();if(x==="metodo"||x==="cuerpo-profesoral"||x==="docentes"){try{if(typeof window.renderFaculty==="function")window.renderFaculty();}catch(e){}try{if(typeof window.hydrateLocalMedia==="function")window.hydrateLocalMedia();}catch(e){}}};}})();</script>
-<button id="ideo-mobile-fab" type="button" onclick="openVirtualReception('general')" aria-label="Admisiones IDEO" class="md:hidden fixed bottom-4 right-4 z-40 px-4 py-2.5 rounded-full text-xs font-semibold bg-[#4C2A85] text-[#F5F3EE] border border-[#D8C5F5]/60 shadow-xl opacity-0 pointer-events-none translate-y-3 transition-all duration-200 cursor-pointer">
+<button id="ideo-mobile-fab" type="button" onclick="openVirtualReception('general')" aria-label="Admisiones IDEO" class="md:hidden fixed bottom-4 right-4 z-40 px-4 py-2.5 rounded-full text-xs font-semibold bg-[#6B3FA0] text-[#F5F3EE] border border-[#D8C5F5]/60 shadow-xl opacity-0 pointer-events-none translate-y-3 transition-all duration-200 cursor-pointer">
     Admisiones IDEO →
   </button>
   <script id="ideo-mobile-fab-scroll">
