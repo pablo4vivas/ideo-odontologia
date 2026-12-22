@@ -907,7 +907,7 @@
       <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-8 pb-2">
         <div class="relative group">
           <!-- Brillo fluor trasero con colores de marca -->
-          <div onclick="iluminarCuadro(this)" class="relative card-iluminable cuadro-degradado-principal grid grid-cols-1 lg:grid-cols-12 gap-8 items-center rounded-2xl p-6 sm:p-9 cursor-pointer border border-fuchsia-300/80">
+          <div onclick="iluminarCuadro(this)" class="relative card-iluminable cuadro-degradado-principal grid grid-cols-1 lg:grid-cols-12 gap-8 items-center rounded-2xl p-6 sm:p-9 cursor-pointer border border-fuchsia-300/80 banner-ideo">
             <div class="lg:col-span-7 space-y-5">
               <span class="etiqueta inline-block text-[11px] font-semibold uppercase tracking-[0.14em] px-3 py-1 rounded-full">Preventa hasta el 10 de enero de 2027</span>
 
@@ -923,7 +923,7 @@
                 Durante la sesión verás la hoja de ruta completa de módulos, las aplicaciones prácticas en consulta, las condiciones de preventa y el proceso para <strong>postular a una beca</strong> según disponibilidad de la cohorte, con acompañamiento directo desde Admisiones IDEO.
               </p>
 
-              <div class="flex flex-col items-center gap-3.5 pt-1">
+              <div class="flex flex-wrap items-center gap-3.5 pt-1">
                 <button onclick="event.stopPropagation(); openVirtualReception('masterclass')" class="btn-slide btn-slide-violeta px-6 py-3.5 rounded-lg text-sm flex items-center gap-2.5">
                   <span>Solicitar acceso en Admisiones IDEO</span>
                   <span class="btn-arrow">→</span>
@@ -1124,7 +1124,7 @@
     <!-- VISTA 2: FORMACIÓN OZONOTERAPIA (AVALES, TEMARIO, DOCENTES E INVERSIÓN) -->
     <section id="page-ozonoterapia" class="page-view">
       <div class="max-w-7xl mx-auto px-5 sm:px-8 py-12 space-y-12">
-        <div onclick="iluminarCuadro(this)" class="card-iluminable cuadro-degradado-principal max-w-3xl space-y-4 p-6 sm:p-8 rounded-2xl cursor-pointer">
+        <div onclick="iluminarCuadro(this)" class="card-iluminable cuadro-degradado-principal max-w-3xl space-y-4 p-6 sm:p-8 rounded-2xl cursor-pointer banner-ideo">
           <span class="text-[11px] font-semibold uppercase tracking-[0.2em] accent-word">Programa Académico · 180 Horas</span>
           <h1 class="font-serif text-4xl sm:text-5xl font-semibold leading-[1.08]">
             Formación en Ozonoterapia <span class="accent-word italic font-normal">Odontológica</span>
@@ -1468,7 +1468,7 @@
     <!-- VISTA 5: MASTERCLASS -->
     <section id="page-masterclass" class="page-view">
       <div class="max-w-7xl mx-auto px-5 sm:px-8 py-12">
-        <div onclick="iluminarCuadro(this)" class="card-iluminable cuadro-degradado-principal grid grid-cols-1 lg:grid-cols-12 gap-8 items-center rounded-2xl p-6 sm:p-8 cursor-pointer">
+        <div onclick="iluminarCuadro(this)" class="card-iluminable cuadro-degradado-principal grid grid-cols-1 lg:grid-cols-12 gap-8 items-center rounded-2xl p-6 sm:p-8 cursor-pointer banner-ideo">
           <div class="lg:col-span-7 space-y-4">
             <span class="text-[11px] font-semibold uppercase tracking-[0.2em] accent-word">Encuentro Introductorio</span>
             <h1 class="font-serif text-3xl sm:text-5xl font-semibold leading-tight">
@@ -1495,7 +1495,7 @@
     <section id="page-guia" class="page-view">
       <div class="max-w-7xl mx-auto px-5 sm:px-8 py-12">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          <div onclick="iluminarCuadro(this)" class="card-iluminable cuadro-degradado-marfil lg:col-span-6 space-y-4 p-6 sm:p-8 rounded-2xl cursor-pointer">
+          <div onclick="iluminarCuadro(this)" class="card-iluminable cuadro-degradado-marfil lg:col-span-6 space-y-4 p-6 sm:p-8 rounded-2xl cursor-pointer banner-ideo">
             <span class="text-[11px] font-semibold uppercase tracking-[0.2em] accent-word">Material Informativo</span>
             <h1 class="font-serif text-3xl sm:text-4xl font-semibold leading-tight">
               Guía PDF del <span class="accent-word italic font-normal">Programa</span> 2027
@@ -1535,7 +1535,7 @@
       </div>
     </div>
   
-<div class="mt-3 space-y-1 text-sm"><div>WhatsApp: <a href="https://wa.me/5493517713663?text=IDEO" target="_blank" rel="noopener noreferrer" class="underline">+54 9 351 771-3663</a></div><div>Instagram: <a href="https://www.instagram.com/ideo.odontologia/" target="_blank" rel="noopener noreferrer" class="underline">@ideo.odontologia</a></div><div class="pt-2 text-xs opacity-80">© 2026 IDEO Odontología · Instituto de Desarrollo y Estudios Odontológicos</div></div></footer>
+<div class="max-w-7xl mx-auto px-5 sm:px-8 pb-8 space-y-1 text-sm"><div>WhatsApp: <a href="https://wa.me/5493517713663?text=IDEO" target="_blank" rel="noopener noreferrer" class="underline">+54 9 351 771-3663</a></div><div>Instagram: <a href="https://www.instagram.com/ideo.odontologia/" target="_blank" rel="noopener noreferrer" class="underline">@ideo.odontologia</a></div><div class="pt-2 text-xs opacity-80">© 2026 IDEO Odontología · Instituto de Desarrollo y Estudios Odontológicos</div></div></footer>
 
   <!-- MODAL RECEPCIÓN VIRTUAL -->
   <div id="virtual-reception-modal" class="fixed inset-0 z-50 hidden bg-[#142B4D]/75 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4" onclick="if(event.target===this)closeVirtualReception()">
@@ -1899,5 +1899,36 @@ footer .text-xs { font-size: 14px !important; }
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeVirtualReception(); });
 })();
 </script>
+<style id="ideo-institucional">
+/* IDEO institucional: blanco, violeta y degradado en los banners. Va al final, después de todo lo demás */
+:root { --ideo-marfil: #FFFFFF; --ideo-superficie: #F3F4F6; --ideo-violeta: #4A2583; --ideo-linea: #D9DCE3; }
+html, body, header, #mobile-menu, #ideo-entry-overlay { background: #FFFFFF !important; }
+.ambient-canvas, .loader-fleeting-photo, .loader-brand-glow { display: none !important; }
+:is(#i, #i #i, .page-view) :is(.cuadro-degradado-principal, .cuadro-degradado-marfil, .cuadro-degradado-azul, .panel-suave-lila, .card-iluminable) { background: #FFFFFF !important; border: 1px solid #D9DCE3 !important; border-radius: 4px !important; box-shadow: none !important; }
+#page-guia#page-guia#page-guia :is(.rounded-2xl, .rounded-xl) { background: #FFFFFF !important; border: 1px solid #D9DCE3 !important; box-shadow: none !important; }
+:is(#i, #i #i, .page-view) .card-iluminable:hover { border-color: #4A2583 !important; }
+:is(#i, #i #i, .page-view) :is(.card-iluminable, .cuadro-degradado-principal, .cuadro-degradado-marfil):is(::before, ::after) { display: none !important; }
+:is(#i, #i #i, .page-view) :is(.rounded-2xl, .rounded-xl, .rounded-lg, img) { border-radius: 4px !important; }
+:is(#i, #i #i, .page-view) :is(h1, h2, h3, h4, p.font-serif) { font-family: Inter, system-ui, sans-serif !important; font-weight: 600 !important; letter-spacing: -0.02em !important; color: #1D2433 !important; }
+:is(#i, #i #i, .page-view) :is(h1, h2, h3, h4) :is(span, em, i) { font-style: normal !important; font-weight: inherit !important; color: #4A2583 !important; }
+:is(#i, #i #i, .page-view) h1 { font-size: clamp(1.9rem, 3.6vw, 3rem) !important; line-height: 1.12 !important; }
+:is(#i, #i #i, .page-view) :is(.accent-word, .text-ideo-violeta) { color: #4A2583 !important; }
+:is(#i, #i #i, .page-view, header) :is(.btn-slide, .btn-slide-violeta, .btn-slide-azul) { background: #4A2583 !important; color: #FFFFFF !important; border: 1px solid #4A2583 !important; border-radius: 4px !important; box-shadow: none !important; }
+:is(#i, #i #i, .page-view, header) :is(.btn-slide, .btn-slide-violeta, .btn-slide-azul):is(:hover, :focus-visible) { background: #2F1658 !important; }
+:is(#i, #i #i, .page-view, header) :is(.btn-slide, .btn-slide-violeta, .btn-slide-azul) * { color: inherit !important; }
+:is(#i, #i #i, .page-view) .etiqueta { background: #F3F4F6 !important; color: #4A2583 !important; border: 0 !important; border-radius: 2px !important; }
+:is(#i, #i #i, .page-view) .syllabus-btn { background: #FFFFFF !important; color: #4A2583 !important; border: 1px solid #D9DCE3 !important; border-radius: 4px !important; }
+:is(#i, #i #i, .page-view) .syllabus-btn.activo { background: #4A2583 !important; color: #FFFFFF !important; }
+:is(#i, #i #i, header) button[onclick*="openVirtualReception"] { background: #4A2583 !important; border-color: #4A2583 !important; border-radius: 4px !important; box-shadow: none !important; }
+/* Banner de cada sección: degradado de un solo color, del violeta luminoso al profundo */
+:is(#i, #i #i #i #i, .page-view) .banner-ideo { background: radial-gradient(70% 150% at 100% 0%, #7A56D8 0%, rgba(122,86,216,.55) 30%, rgba(122,86,216,.16) 65%, rgba(122,86,216,0) 100%), linear-gradient(100deg, #5B35A8 0%, #4A2583 50%, #2A1452 100%) !important; border: 0 !important; border-radius: 12px !important; max-width: none !important; }
+:is(#i, #i #i #i #i, .page-view) .banner-ideo :is(h1, h2, p, strong, h1 span, h2 span, .accent-word, .text-ideo-violeta) { color: #FFFFFF !important; }
+:is(#i, #i #i #i #i, .page-view) .banner-ideo > :is(h1, h2, p) { max-width: 46rem; }
+:is(#i, #i #i #i #i, .page-view) .banner-ideo .btn-slide { background: #FFFFFF !important; color: #4A2583 !important; border-color: #FFFFFF !important; }
+:is(#i, #i #i #i #i, .page-view) .banner-ideo .btn-slide:is(:hover, :focus-visible) { background: #F3F4F6 !important; }
+:is(#i, #i #i #i #i, .page-view) .banner-ideo .etiqueta { background: #FFFFFF !important; color: #4A2583 !important; }
+:is(#i, #i #i, footer) { background: #2F1658 !important; border: 0 !important; }
+:is(#i, #i #i, footer) :is(p, a, button, div, span) { color: #FFFFFF !important; }
+</style>
 </body>
 </html>
