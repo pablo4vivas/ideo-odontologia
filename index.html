@@ -923,7 +923,7 @@
                 Durante la sesión verás la hoja de ruta completa de módulos, las aplicaciones prácticas en consulta, las condiciones de preventa y el proceso para <strong>postular a una beca</strong> según disponibilidad de la cohorte, con acompañamiento directo desde Admisiones IDEO.
               </p>
 
-              <div class="flex flex-wrap items-center gap-3.5 pt-1">
+              <div class="flex flex-col items-center gap-3.5 pt-1">
                 <button onclick="event.stopPropagation(); openVirtualReception('masterclass')" class="btn-slide btn-slide-violeta px-6 py-3.5 rounded-lg text-sm flex items-center gap-2.5">
                   <span>Solicitar acceso en Admisiones IDEO</span>
                   <span class="btn-arrow">→</span>
@@ -1019,7 +1019,7 @@
             <div class="space-y-4">
               <div class="flex items-center justify-between pb-3.5 border-b border-ideo-marfil/20">
                 <span class="text-[11px] font-semibold uppercase tracking-[0.18em] accent-word">Programa Principal · 2027</span>
-                <span class="text-xs font-medium text-ideo-marfil bg-ideo-marfil/15 px-2.5 py-1 rounded-md border border-ideo-marfil/30">Cupos limitados</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-md border etiqueta whitespace-nowrap">Cupos limitados</span>
               </div>
 
               <div>
@@ -1053,7 +1053,7 @@
                 <span class="btn-arrow">→</span>
               </button>
               <button onclick="event.stopPropagation(); navigateTo('guia')" class="flex-1 btn-slide btn-slide-azul px-4 py-3 rounded-lg text-xs sm:text-sm flex items-center justify-center gap-2">
-                <span>Descargar Guía PDF</span>
+                <span>Pedir la Guía PDF</span>
                 <span class="btn-arrow">→</span>
               </button>
             </div>
@@ -1108,47 +1108,7 @@
 <div id="inicio-elvira-card" class="panel-suave-lila rounded-2xl p-6 sm:p-7 mt-8"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center"><div class="md:col-span-4"><div class="aspect-[4/4.6] max-w-[300px] w-full mx-auto rounded-xl overflow-hidden bg-ideo-superficie p-1.5 border-2 border-ideo-violeta"><img data-real-src="/DRA ELVIRA.jpg" alt="Dra. Elvira Rosas Alvarado" class="w-full h-full object-cover object-top rounded-lg" /></div></div><div class="md:col-span-8 space-y-3"><span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-ideo-violeta">Dirección Académica</span><h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ideo-azul leading-tight">Dra. Elvira <span class="italic font-normal text-ideo-violeta">Rosas Alvarado</span></h2><p class="text-sm leading-relaxed">Dra. Elvira Rosas Alvarado, odontóloga egresada de la Universidad Central de Venezuela, con más de 30 años de práctica clínica y docencia. Fundadora de IDEO Odontología, creadora del Método Dento Decodificación y coordinadora del Curso de Ozonoterapia en Odontología de la UCV.</p><button type="button" onclick="navigateTo('elvira')" class="btn-slide btn-slide-violeta px-5 py-2.5 rounded-lg text-xs sm:text-sm inline-flex items-center gap-2"><span>Ver biografía completa</span><span class="btn-arrow">→</span></button></div></div></div>
 
 </div>
-      <section id="seccion-testimonios" class="mt-10 rounded-2xl cuadro-degradado-marfil p-6 sm:p-8 shadow-sm">
-        <div class="mb-5">
-          <p class="text-[11px] font-semibold uppercase tracking-[0.16em] accent-word">Comunidad y Experiencia</p>
-          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ideo-azul mt-1">Experiencias</h2>
-          <p class="text-xs sm:text-sm text-ideo-muted mt-1">Toca una foto para verla en grande.</p>
-        </div>
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-          <div class="lg:col-span-7 grid grid-cols-5 gap-2.5 sm:gap-3">
-            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-1-1.jpg" data-alt="Testimonio 1" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
-              <img src="assets/media/testimonios/testimonio-1-1.jpg" alt="Testimonio 1" class="w-full h-full object-cover rounded-[10px]" />
-            </button>
-            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-2.jpg" data-alt="Testimonio 2" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
-              <img src="assets/media/testimonios/testimonio-2.jpg" alt="Testimonio 2" class="w-full h-full object-cover rounded-[10px]" />
-            </button>
-            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-3.jpg" data-alt="Testimonio 3" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
-              <img src="assets/media/testimonios/testimonio-3.jpg" alt="Testimonio 3" class="w-full h-full object-cover rounded-[10px]" />
-            </button>
-            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-4.jpg" data-alt="Testimonio 4" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
-              <img src="assets/media/testimonios/testimonio-4.jpg" alt="Testimonio 4" class="w-full h-full object-cover rounded-[10px]" />
-            </button>
-            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-5.jpg" data-alt="Testimonio 5" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
-              <img src="assets/media/testimonios/testimonio-5.jpg" alt="Testimonio 5" class="w-full h-full object-cover rounded-[10px]" />
-            </button>
-            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-dsc00841.jpg" data-alt="Testimonio DSC00841" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
-              <img src="assets/media/testimonios/testimonio-dsc00841.jpg" alt="Testimonio DSC00841" class="w-full h-full object-cover rounded-[10px]" />
-            </button>
-            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-dsc00852.jpg" data-alt="Testimonio DSC00852" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
-              <img src="assets/media/testimonios/testimonio-dsc00852.jpg" alt="Testimonio DSC00852" class="w-full h-full object-cover rounded-[10px]" />
-            </button>
-            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-dsc00925.jpg" data-alt="Testimonio DSC00925" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
-              <img src="assets/media/testimonios/testimonio-dsc00925.jpg" alt="Testimonio DSC00925" class="w-full h-full object-cover rounded-[10px]" />
-            </button>
-            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-dsc00927.jpg" data-alt="Testimonio DSC00927" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
-              <img src="assets/media/testimonios/testimonio-dsc00927.jpg" alt="Testimonio DSC00927" class="w-full h-full object-cover rounded-[10px]" />
-            </button>
-          </div>
-          <div class="lg:col-span-5 rounded-xl bg-white/90 border border-ideo-azul/15 p-3 flex items-center justify-center min-h-[240px] max-h-[340px]">
-            <img id="preview-testimonio-img" src="assets/media/testimonios/testimonio-1-1.jpg" alt="Vista previa testimonio" class="max-h-[300px] w-auto max-w-full object-contain rounded-lg" />
-          </div>
-        </div>
-      </section>
+      
       <script>
         function verPreviewTestimonio(el) {
           var img = document.getElementById("preview-testimonio-img");
@@ -1223,7 +1183,7 @@
         </div>
 
         <div class="cuadro-degradado-marfil rounded-2xl p-6 space-y-5">
-          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="flex flex-col gap-4">
             <div>
               <h2 class="font-serif text-2xl font-semibold">Estructura Temática del Programa</h2>
               <p class="text-xs sm:text-sm">Filtra los ejes formativos según el área clínica o académica de tu interés.</p>
@@ -1301,7 +1261,48 @@
           </div>
         </div>
 
-        <div class="pt-6 space-y-6"><div><span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-ideo-violeta">Cuerpo Profesoral</span><h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ideo-azul mt-1">Docentes y disertantes <span class="italic font-normal text-ideo-violeta">invitados</span></h2></div><div id="faculty-grid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5"></div></div>
+        <div id="seccion-docentes" class="space-y-6"><div><span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-ideo-violeta">Cuerpo Profesoral</span><h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ideo-azul mt-1">Docentes y disertantes <span class="italic font-normal text-ideo-violeta">invitados</span></h2></div><div id="faculty-grid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5"></div></div>
+        <section id="seccion-testimonios" class="rounded-2xl cuadro-degradado-marfil p-6 sm:p-8 shadow-sm">
+        <div class="mb-5">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.16em] accent-word">Comunidad y Experiencia</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ideo-azul mt-1">Experiencias</h2>
+          <p class="text-xs sm:text-sm text-ideo-muted mt-1">Toca una foto para verla en grande.</p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-5 grid grid-cols-3 gap-2.5 sm:gap-3">
+            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-1-1.jpg" data-alt="Testimonio 1" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
+              <img src="assets/media/testimonios/testimonio-1-1.jpg" alt="Testimonio 1" class="w-full h-full object-cover rounded-[10px]" />
+            </button>
+            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-2.jpg" data-alt="Testimonio 2" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
+              <img src="assets/media/testimonios/testimonio-2.jpg" alt="Testimonio 2" class="w-full h-full object-cover rounded-[10px]" />
+            </button>
+            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-3.jpg" data-alt="Testimonio 3" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
+              <img src="assets/media/testimonios/testimonio-3.jpg" alt="Testimonio 3" class="w-full h-full object-cover rounded-[10px]" />
+            </button>
+            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-4.jpg" data-alt="Testimonio 4" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
+              <img src="assets/media/testimonios/testimonio-4.jpg" alt="Testimonio 4" class="w-full h-full object-cover rounded-[10px]" />
+            </button>
+            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-5.jpg" data-alt="Testimonio 5" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
+              <img src="assets/media/testimonios/testimonio-5.jpg" alt="Testimonio 5" class="w-full h-full object-cover rounded-[10px]" />
+            </button>
+            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-dsc00841.jpg" data-alt="Testimonio DSC00841" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
+              <img src="assets/media/testimonios/testimonio-dsc00841.jpg" alt="Testimonio DSC00841" class="w-full h-full object-cover rounded-[10px]" />
+            </button>
+            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-dsc00852.jpg" data-alt="Testimonio DSC00852" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
+              <img src="assets/media/testimonios/testimonio-dsc00852.jpg" alt="Testimonio DSC00852" class="w-full h-full object-cover rounded-[10px]" />
+            </button>
+            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-dsc00925.jpg" data-alt="Testimonio DSC00925" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
+              <img src="assets/media/testimonios/testimonio-dsc00925.jpg" alt="Testimonio DSC00925" class="w-full h-full object-cover rounded-[10px]" />
+            </button>
+            <button type="button" onmouseenter="verPreviewTestimonio(this)" onfocus="verPreviewTestimonio(this)" onclick="verPreviewTestimonio(this)" data-src="assets/media/testimonios/testimonio-dsc00927.jpg" data-alt="Testimonio DSC00927" class="group rounded-xl overflow-hidden border border-ideo-azul/15 bg-white/80 aspect-square p-0.5 focus:outline-none focus:ring-2 focus:ring-ideo-violeta transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer">
+              <img src="assets/media/testimonios/testimonio-dsc00927.jpg" alt="Testimonio DSC00927" class="w-full h-full object-cover rounded-[10px]" />
+            </button>
+          </div>
+          <div class="lg:col-span-5 rounded-xl bg-white/90 border border-ideo-azul/15 p-3 flex items-center justify-center min-h-[240px] max-h-[340px]">
+            <img id="preview-testimonio-img" src="assets/media/testimonios/testimonio-1-1.jpg" alt="Vista previa testimonio" class="max-h-[300px] w-auto max-w-full object-contain rounded-lg" />
+          </div>
+        </div>
+      </section>
       </div>
     </section>
 
@@ -1322,7 +1323,7 @@
           <div onclick="iluminarCuadro(this)" class="card-iluminable cuadro-degradado-principal lg:col-span-8 rounded-2xl p-6 sm:p-8 space-y-4 cursor-pointer">
             <span class="text-[11px] font-semibold uppercase tracking-[0.2em] accent-word">Dirección Académica</span>
             <h2 class="font-serif text-3xl sm:text-4xl font-semibold">
-              Trayectoria clínica, docencia y <span class="accent-word italic font-normal">visión</span> integradora
+              Trayectoria clínica, docencia y <span class="accent-word italic font-normal">visión</span> integral
             </h2>
             <p class="text-sm sm:text-base leading-relaxed">
               <p class="text-sm leading-relaxed mt-3"><strong>Dra. Elvira Rosas, odontóloga y fundadora de IDEO Odontología</strong><br>La Dra. Elvira Rosas Alvarado es odontóloga egresada de la Universidad Central de Venezuela (1993), con más de 30 años de práctica clínica y docencia. Vive en Córdoba, Argentina, donde tiene matrícula profesional (Universidad Nacional de Córdoba, 2025). Fundó IDEO Odontología, Instituto de Desarrollo y Estudios Odontológicos, para formar odontólogos de Venezuela, Argentina y la región.</p>
@@ -1499,26 +1500,10 @@
             <h1 class="font-serif text-3xl sm:text-4xl font-semibold leading-tight">
               Guía PDF del <span class="accent-word italic font-normal">Programa</span> 2027
             </h1>
-            <p class="text-sm sm:text-base leading-relaxed">
-              Completa tus datos para registrar tu solicitud de la Guía PDF de la Formación en Ozonoterapia Odontológica (180 horas).
+            <p class="text-sm leading-relaxed">Todo el programa de la Formación en Ozonoterapia Odontológica (180 horas) en un solo documento.
             </p>
           </div>
-          <form id="guia-pdf-form" onsubmit="handleGuiaSubmit(event)" class="card-iluminable cuadro-degradado-principal lg:col-span-6 rounded-2xl p-6 sm:p-8 space-y-4">
-            <h2 class="font-serif text-2xl font-semibold">Solicitar Guía PDF</h2>
-            <div>
-              <label for="guia-nombre" class="block text-xs font-semibold uppercase tracking-wider text-ideo-marfil mb-1.5">Nombre y apellido</label>
-              <input id="guia-nombre" type="text" required placeholder="Ej. Dra. Sofía Méndez" class="w-full px-4 py-3 rounded-lg bg-ideo-marfil border border-ideo-linea text-sm text-ideo-azul focus:outline-none" />
-            </div>
-            <div>
-              <label for="guia-email" class="block text-xs font-semibold uppercase tracking-wider text-ideo-marfil mb-1.5">Correo electrónico</label>
-              <input id="guia-email" type="email" required placeholder="nombre@clinica.com" class="w-full px-4 py-3 rounded-lg bg-ideo-marfil border border-ideo-linea text-sm text-ideo-azul focus:outline-none" />
-            </div>
-            <button type="submit" class="btn-slide btn-slide-violeta w-full py-3.5 px-5 rounded-lg text-sm flex items-center justify-center gap-2">
-              <span>Registrar y habilitar Guía PDF</span>
-              <span class="btn-arrow">→</span>
-            </button>
-            <div id="guia-status" class="hidden p-4 rounded-xl bg-ideo-marfil text-xs sm:text-sm text-ideo-azul"></div>
-          </form>
+          <div class="rounded-2xl p-6 space-y-4 border border-ideo-linea bg-white/80"><h3 class="font-serif text-2xl font-semibold">Recibe la Guía PDF</h3><p class="text-sm leading-relaxed">Escríbenos y te enviamos la guía con el programa, los docentes y las formas de inscripción.</p><button type="button" onclick="openVirtualReception('guia')" class="btn-slide btn-slide-violeta px-5 py-3 rounded-lg text-sm inline-flex items-center gap-2"><span>Pedir la Guía PDF</span><span class="btn-arrow">→</span></button></div>
         </div>
       </div>
     </section>
@@ -1549,7 +1534,8 @@
         <button onclick="navigateTo('guia')" class="block hover:underline">Guía PDF</button>
       </div>
     </div>
-  </footer>
+  
+<div class="mt-3 space-y-1 text-sm"><div>WhatsApp: <a href="https://wa.me/5493517713663?text=IDEO" target="_blank" rel="noopener noreferrer" class="underline">+54 9 351 771-3663</a></div><div>Instagram: <a href="https://www.instagram.com/ideo.odontologia/" target="_blank" rel="noopener noreferrer" class="underline">@ideo.odontologia</a></div><div class="pt-2 text-xs opacity-80">© 2026 IDEO Odontología · Instituto de Desarrollo y Estudios Odontológicos</div></div></footer>
 
   <!-- MODAL RECEPCIÓN VIRTUAL -->
   <div id="virtual-reception-modal" class="fixed inset-0 z-50 hidden bg-[#142B4D]/75 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4" onclick="if(event.target===this)closeVirtualReception()">
@@ -1751,16 +1737,6 @@
       document.getElementById('virtual-reception-modal')?.classList.add('hidden');
     }
 
-    function handleGuiaSubmit(event) {
-      event.preventDefault();
-      const nombre = document.getElementById('guia-nombre')?.value.trim() || '';
-      const email = document.getElementById('guia-email')?.value.trim() || '';
-      const statusBox = document.getElementById('guia-status');
-      if (!statusBox) return;
-      statusBox.classList.remove('hidden');
-      statusBox.innerHTML = `<p class="font-semibold text-ideo-azul">Solicitud registrada para ${nombre} (${email}).</p>`;
-    }
-
     function closeEntryOverlay() {
       const overlay = document.getElementById('ideo-entry-overlay');
       if (overlay) overlay.classList.add('is-done');
@@ -1875,6 +1851,10 @@ footer .text-xs { font-size: 14px !important; }
 /* 9. Letra minima */
 .page-view p.text-xs { font-size: 14px !important; line-height: 1.55 !important; }
 .page-view button.text-xs, .page-view .btn-slide.text-xs { font-size: 14px !important; min-height: 44px; }
+/* Color: solo violetas del manual, sin fucsia */
+.page-view :is(h1, h2, h3, h4) .accent-word, .page-view :is(h1, h2, h3, h4) .text-ideo-violeta { color: #6B3FA0 !important; }
+.page-view :is(h1, h2, h3, h4) { color: #1E1B4B !important; }
+.page-view [class*="border-fuchsia"] { border-color: #C4B5FD !important; }
 </style>
 <script id="ideo-ajustes-js">
 (function () {
