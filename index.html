@@ -1503,7 +1503,7 @@
             <p class="text-sm leading-relaxed">Todo el programa de la Formación en Ozonoterapia Odontológica (180 horas) en un solo documento.
             </p>
           </div>
-          <div class="rounded-2xl p-6 space-y-4 border border-ideo-linea bg-white/80"><h3 class="font-serif text-2xl font-semibold">Recibe la Guía PDF</h3><p class="text-sm leading-relaxed">Escríbenos y te enviamos la guía con el programa, los docentes y las formas de inscripción.</p><button type="button" onclick="openVirtualReception('guia')" class="btn-slide btn-slide-violeta px-5 py-3 rounded-lg text-sm inline-flex items-center gap-2"><span>Pedir la Guía PDF</span><span class="btn-arrow">→</span></button></div>
+          <div class="rounded-2xl p-6 space-y-4 border border-ideo-linea bg-white/80 lg:col-span-6 w-full min-w-0"><h3 class="font-serif text-2xl font-semibold">Recibe la Guía PDF</h3><p class="text-sm leading-relaxed">Escríbenos y te enviamos la guía con el programa, los docentes y las formas de inscripción.</p><button type="button" onclick="openVirtualReception('guia')" class="btn-slide btn-slide-violeta px-5 py-3 rounded-lg text-sm inline-flex items-center gap-2"><span>Pedir la Guía PDF</span><span class="btn-arrow">→</span></button></div>
         </div>
       </div>
     </section>
@@ -1855,6 +1855,10 @@ footer .text-xs { font-size: 14px !important; }
 .page-view :is(h1, h2, h3, h4) .accent-word, .page-view :is(h1, h2, h3, h4) .text-ideo-violeta { color: #6B3FA0 !important; }
 .page-view :is(h1, h2, h3, h4) { color: #1E1B4B !important; }
 .page-view [class*="border-fuchsia"] { border-color: #C4B5FD !important; }
+
+/* Fix grid Guia PDF */
+#page-guia .grid > div { min-width: 0; }
+@media (min-width: 1024px) { #page-guia .grid > div { grid-column: span 6 / span 6; } }
 </style>
 <script id="ideo-ajustes-js">
 (function () {
