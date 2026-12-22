@@ -728,9 +728,11 @@
     }
   </style>
   <style id="ideo-header-hide-admisiones">
-    header button[onclick*="openVirtualReception"],
-    header a[onclick*="openVirtualReception"] {
-      display: none !important;
+    @media (max-width: 767px) {
+      header button[onclick*="openVirtualReception"],
+      header a[onclick*="openVirtualReception"] {
+        display: none !important;
+      }
     }
   </style>
 </head>
