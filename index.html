@@ -783,6 +783,39 @@
       filter: hue-rotate(-8deg) saturate(0.85) !important;
     }
   </style>
+  <style id="ideo-masterclass-glow-fix">
+    #ideo-brand-palette-manual .cuadro-degradado-principal,
+    #ideo-brand-palette-manual .cuadro-degradado-marfil,
+    .cuadro-degradado-principal,
+    .cuadro-degradado-marfil {
+      box-shadow: 0 24px 68px -14px rgba(58, 38, 107, 0.55), 0 0 90px -18px rgba(20, 43, 77, 0.45) !important;
+    }
+    section[id*="masterclass" i] [class*="blur" i],
+    section[id*="masterclass" i] [class*="glow" i],
+    section[id*="masterclass" i] [class*="halo" i],
+    section[id*="masterclass" i] [class*="destello" i],
+    main > section:first-of-type [class*="blur" i],
+    main > section:first-of-type [class*="glow" i],
+    main > section:first-of-type [class*="halo" i],
+    main > section:first-of-type [class*="destello" i] {
+      background: radial-gradient(circle at 50% 45%, rgba(107, 63, 160, 0.52), rgba(58, 38, 107, 0.36) 55%, rgba(20, 43, 77, 0) 78%) !important;
+      opacity: 0.92 !important;
+      filter: blur(42px) saturate(1.1) !important;
+    }
+    section[id*="masterclass" i] .cuadro-degradado-principal::before,
+    section[id*="masterclass" i] .cuadro-degradado-marfil::before,
+    main > section:first-of-type .cuadro-degradado-principal::before,
+    main > section:first-of-type .cuadro-degradado-marfil::before {
+      content: "";
+      position: absolute;
+      inset: -18px;
+      z-index: -1;
+      border-radius: inherit;
+      background: radial-gradient(ellipse at center, rgba(107, 63, 160, 0.42), rgba(58, 38, 107, 0.28) 58%, rgba(20, 43, 77, 0) 78%);
+      filter: blur(28px);
+      pointer-events: none;
+    }
+  </style>
 </head>
 <body class="selection:bg-ideo-violeta selection:text-ideo-marfil">
 
